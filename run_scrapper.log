@@ -1,0 +1,501 @@
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:19:00 PM +06 2025
+--------------------------------
+[INFO] Activating conda environment: scrapper-env
+
+CommandNotFoundError: Your shell has not been properly configured to use 'conda activate'.
+To initialize your shell, run
+
+    $ conda init <SHELL_NAME>
+
+Currently supported shells are:
+  - bash
+  - fish
+  - tcsh
+  - xonsh
+  - zsh
+  - powershell
+
+See 'conda init --help' for more information and options.
+
+IMPORTANT: You may need to close and restart your shell after running 'conda init'.
+
+
+[ERROR] Failed to activate conda environment: scrapper-env
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:20:24 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 351802
+[INFO] Running Python scrapper
+351802:C 19 Aug 2025 12:20:24.968 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+351802:C 19 Aug 2025 12:20:24.968 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=351802, just started
+351802:C 19 Aug 2025 12:20:24.968 * Configuration loaded
+351802:M 19 Aug 2025 12:20:24.969 * monotonic clock: POSIX clock_gettime
+351802:M 19 Aug 2025 12:20:24.969 * Running mode=standalone, port=6376.
+351802:M 19 Aug 2025 12:20:24.970 * Server initialized
+351802:M 19 Aug 2025 12:20:24.970 * Loading RDB produced by version 7.2.4
+351802:M 19 Aug 2025 12:20:24.970 * RDB age 88 seconds
+351802:M 19 Aug 2025 12:20:24.970 * RDB memory usage when created 1.09 Mb
+351802:M 19 Aug 2025 12:20:24.970 * Done loading RDB, keys loaded: 0, keys expired: 0.
+351802:M 19 Aug 2025 12:20:24.970 * DB loaded from disk: 0.000 seconds
+351802:M 19 Aug 2025 12:20:24.970 * Ready to accept connections tcp
+/home/nahid/anaconda3/envs/scrapper-env/bin/python: Error while finding module specification for 'scrapper.main' (ModuleNotFoundError: No module named 'scrapper')
+[ERROR] Python scrapper failed
+351802:signal-handler (1755584424) Received SIGTERM scheduling shutdown...
+351802:M 19 Aug 2025 12:20:25.072 * User requested shutdown...
+351802:M 19 Aug 2025 12:20:25.072 * Saving the final RDB snapshot before exiting.
+351802:M 19 Aug 2025 12:20:25.076 * DB saved on disk
+351802:M 19 Aug 2025 12:20:25.076 # Redis is now ready to exit, bye bye...
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:21:24 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 352690
+[INFO] Running Python scrapper
+352690:C 19 Aug 2025 12:21:24.457 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+352690:C 19 Aug 2025 12:21:24.457 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=352690, just started
+352690:C 19 Aug 2025 12:21:24.457 * Configuration loaded
+352690:M 19 Aug 2025 12:21:24.458 * monotonic clock: POSIX clock_gettime
+352690:M 19 Aug 2025 12:21:24.458 * Running mode=standalone, port=6376.
+352690:M 19 Aug 2025 12:21:24.459 * Server initialized
+352690:M 19 Aug 2025 12:21:24.459 * Loading RDB produced by version 7.2.4
+352690:M 19 Aug 2025 12:21:24.459 * RDB age 59 seconds
+352690:M 19 Aug 2025 12:21:24.459 * RDB memory usage when created 0.83 Mb
+352690:M 19 Aug 2025 12:21:24.459 * Done loading RDB, keys loaded: 0, keys expired: 0.
+352690:M 19 Aug 2025 12:21:24.459 * DB loaded from disk: 0.000 seconds
+352690:M 19 Aug 2025 12:21:24.459 * Ready to accept connections tcp
+2025-08-19 12:21:24,621 - INFO - Starting web scraper...
+2025-08-19 12:21:24,621 - INFO - Loaded 3 base URLs
+2025-08-19 12:21:24,621 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:21:24,621 - INFO - Starting crawl of domain: example.com
+2025-08-19 12:21:24,621 - INFO - Crawling: https://example.com
+2025-08-19 12:21:27,776 - INFO - Crawling completed. Discovered 1 URLs for example.com
+2025-08-19 12:21:27,776 - INFO - Starting crawl of domain: python.org
+2025-08-19 12:21:27,776 - INFO - Crawling: https://python.org
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:24:36 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 356328
+[INFO] Running Python scrapper
+356328:C 19 Aug 2025 12:24:36.866 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+356328:C 19 Aug 2025 12:24:36.866 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=356328, just started
+356328:C 19 Aug 2025 12:24:36.866 * Configuration loaded
+356328:M 19 Aug 2025 12:24:36.866 * monotonic clock: POSIX clock_gettime
+356328:M 19 Aug 2025 12:24:36.867 * Running mode=standalone, port=6376.
+356328:M 19 Aug 2025 12:24:36.867 * Server initialized
+356328:M 19 Aug 2025 12:24:36.867 * Loading RDB produced by version 7.2.4
+356328:M 19 Aug 2025 12:24:36.867 * RDB age 187 seconds
+356328:M 19 Aug 2025 12:24:36.867 * RDB memory usage when created 0.87 Mb
+356328:M 19 Aug 2025 12:24:36.867 * Done loading RDB, keys loaded: 0, keys expired: 0.
+356328:M 19 Aug 2025 12:24:36.867 * DB loaded from disk: 0.000 seconds
+356328:M 19 Aug 2025 12:24:36.867 * Ready to accept connections tcp
+2025-08-19 12:24:37,082 - INFO - Starting web scraper...
+2025-08-19 12:24:37,082 - INFO - Loaded 1 base URLs
+2025-08-19 12:24:37,082 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:24:37,082 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:24:37,082 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:24:39,305 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment
+2025-08-19 12:24:42,794 - INFO - Crawling: https://www.dhakatribune.com/feature
+2025-08-19 12:24:45,119 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:24:47,387 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:24:49,736 - INFO - Crawling: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:24:52,494 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:24:54,836 - INFO - Crawling: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:24:57,401 - INFO - Crawling: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:24:59,863 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:25:02,326 - INFO - Crawling: https://www.dhakatribune.com/topic
+2025-08-19 12:25:04,556 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+2025-08-19 12:25:06,838 - INFO - Crawling: https://www.dhakatribune.com/sport
+2025-08-19 12:25:09,384 - INFO - Crawling: https://www.dhakatribune.com/business
+2025-08-19 12:25:11,857 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389346/met-office-predicts-rain-across-country
+2025-08-19 12:25:14,297 - INFO - Crawling: https://www.dhakatribune.com/author/liakat-ali-badal
+2025-08-19 12:25:16,658 - INFO - Crawling: https://www.dhakatribune.com/opinion/op-ed/389348/the-alaska-table-where-thawing-ground-rewrites
+2025-08-19 12:25:18,869 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/389266/afghans-to-host-tigers-after-asia-cup
+2025-08-19 12:25:21,149 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389154/one-bank-holds-26th-agm
+2025-08-19 12:25:23,366 - INFO - Crawling: https://www.dhakatribune.com/sport/football/389331/alonso-says-no-excuses-as-real-prepare-for-laliga
+2025-08-19 12:25:25,843 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/338911/january-was-world-s-warmest-on-record-eu
+2025-08-19 12:25:28,080 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/377765/mild-heat-wave-sweeps-over-some-districts
+2025-08-19 12:25:30,326 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/377899/sarjis-committed-to-entering-parliament-through
+2025-08-19 12:25:32,688 - INFO - Crawling: https://www.dhakatribune.com/author/unb1
+2025-08-19 12:25:35,405 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/386951/teesta-water-may-cross-danger-level-raising-fears
+2025-08-19 12:25:37,691 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389015/%E2%80%98astha%E2%80%99-app-achieves-major-milestone-with-1m-users
+2025-08-19 12:25:39,927 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/384490/oc-transferred-after-outcry-over-rokeya-university
+2025-08-19 12:25:42,182 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/384327/protest-rally-at-begum-rokeya-university-demanding
+2025-08-19 12:25:44,709 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/bangladesh-environment/389064/rain-likely-across-country
+2025-08-19 12:25:46,963 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/technology/363660/folding-phones-a-game-changer-or-just-a-gimmick
+2025-08-19 12:25:49,208 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/385743/3-teenagers-die-after-drowning-in-rangpur
+2025-08-19 12:25:51,773 - INFO - Crawling: https://www.dhakatribune.com/topic/flood
+2025-08-19 12:25:54,228 - INFO - Crawling: https://www.dhakatribune.com/topic/sarjis-alam
+2025-08-19 12:25:56,692 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389338/interns%E2%80%99-strike-at-sbmch-enters-day-2
+2025-08-19 12:25:59,144 - INFO - Crawling: https://www.dhakatribune.com/financial-markets
+2025-08-19 12:26:02,762 - INFO - Crawling: https://www.dhakatribune.com/author/saudia-afrin-12
+2025-08-19 12:26:05,182 - INFO - Crawling: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:07,704 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:10,216 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:12,661 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:15,126 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:17,357 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:19,623 - INFO - Crawling: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:21,937 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:24,334 - INFO - Crawling: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:26:26,618 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:26:28,900 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:26:31,193 - INFO - Crawling: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:26:33,562 - INFO - Crawling: https://www.dhakatribune.com/archive
+2025-08-19 12:26:36,002 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:26:38,506 - INFO - Crawling completed. Discovered 50 URLs for www.dhakatribune.com
+2025-08-19 12:26:38,506 - INFO - Discovered 50 URLs to scrape
+2025-08-19 12:26:38,506 - INFO - Phase 2: Scraping content...
+2025-08-19 12:26:38,506 - INFO - Starting to scrape 50 URLs
+2025-08-19 12:26:38,506 - INFO - Progress: 1/50
+2025-08-19 12:26:38,508 - INFO - Scraping: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:39,689 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:40,689 - INFO - Progress: 2/50
+2025-08-19 12:26:40,690 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:41,793 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:42,793 - INFO - Progress: 3/50
+2025-08-19 12:26:42,794 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:43,884 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:44,886 - INFO - Progress: 4/50
+2025-08-19 12:26:44,886 - INFO - Scraping: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:46,083 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:47,084 - INFO - Progress: 5/50
+2025-08-19 12:26:47,085 - INFO - Scraping: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:48,141 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:49,142 - INFO - Progress: 6/50
+2025-08-19 12:26:49,143 - INFO - Scraping: https://www.dhakatribune.com/feature
+2025-08-19 12:26:50,675 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature
+2025-08-19 12:26:51,676 - INFO - Progress: 7/50
+2025-08-19 12:26:51,677 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:52,851 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:53,853 - INFO - Progress: 8/50
+2025-08-19 12:26:53,854 - INFO - Scraping: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:55,002 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:56,004 - INFO - Progress: 9/50
+2025-08-19 12:26:56,005 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:57,080 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:58,082 - INFO - Progress: 10/50
+2025-08-19 12:26:58,082 - INFO - Scraping: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:26:59,597 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:27:00,598 - INFO - Progress: 11/50
+2025-08-19 12:27:00,599 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:27:01,661 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:27:02,661 - INFO - Progress: 12/50
+2025-08-19 12:27:02,662 - INFO - Scraping: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:03,869 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:04,870 - INFO - Progress: 13/50
+2025-08-19 12:27:04,871 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:27:06,348 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:27:07,350 - INFO - Progress: 14/50
+2025-08-19 12:27:07,351 - INFO - Scraping: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:27:08,605 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:27:09,606 - INFO - Progress: 15/50
+2025-08-19 12:27:09,607 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:27:10,885 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:27:11,886 - INFO - Progress: 16/50
+2025-08-19 12:27:11,887 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:27:13,455 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:27:14,456 - INFO - Progress: 17/50
+2025-08-19 12:27:14,457 - INFO - Scraping: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:27:15,893 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:27:16,894 - INFO - Progress: 18/50
+2025-08-19 12:27:16,894 - INFO - Scraping: https://www.dhakatribune.com/archive
+2025-08-19 12:27:18,337 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/archive
+2025-08-19 12:27:19,339 - INFO - Progress: 19/50
+2025-08-19 12:27:19,340 - INFO - Scraping: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:27:20,782 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:27:21,783 - INFO - Progress: 20/50
+2025-08-19 12:27:21,784 - INFO - Scraping: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:27:23,029 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:27:24,029 - INFO - Progress: 21/50
+2025-08-19 12:27:24,030 - INFO - Scraping: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:27:25,275 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:27:26,275 - INFO - Progress: 22/50
+2025-08-19 12:27:26,276 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:27:27,555 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:27:28,556 - INFO - Progress: 23/50
+2025-08-19 12:27:28,556 - INFO - Scraping: https://www.dhakatribune.com/topic
+2025-08-19 12:27:29,891 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic
+2025-08-19 12:27:30,891 - INFO - Progress: 24/50
+2025-08-19 12:27:30,892 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:27:32,154 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:27:33,156 - INFO - Progress: 25/50
+2025-08-19 12:27:33,157 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+2025-08-19 12:27:34,609 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:27:37 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 359970
+[INFO] Running Python scrapper
+359970:C 19 Aug 2025 12:27:37.840 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+359970:C 19 Aug 2025 12:27:37.840 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=359970, just started
+359970:C 19 Aug 2025 12:27:37.840 * Configuration loaded
+359970:M 19 Aug 2025 12:27:37.840 * monotonic clock: POSIX clock_gettime
+359970:M 19 Aug 2025 12:27:37.841 * Running mode=standalone, port=6376.
+359970:M 19 Aug 2025 12:27:37.841 * Server initialized
+359970:M 19 Aug 2025 12:27:37.841 * Loading RDB produced by version 7.2.4
+359970:M 19 Aug 2025 12:27:37.841 * RDB age 3 seconds
+359970:M 19 Aug 2025 12:27:37.841 * RDB memory usage when created 1.01 Mb
+359970:M 19 Aug 2025 12:27:37.842 * Done loading RDB, keys loaded: 26, keys expired: 0.
+359970:M 19 Aug 2025 12:27:37.842 * DB loaded from disk: 0.000 seconds
+359970:M 19 Aug 2025 12:27:37.842 * Ready to accept connections tcp
+2025-08-19 12:27:38,008 - INFO - Starting web scraper...
+2025-08-19 12:27:38,008 - INFO - Loaded 1 base URLs
+2025-08-19 12:27:38,008 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:27:38,008 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:27:38,008 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:40,520 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 12:27:42,832 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388700/turning-over-a-new-leaf
+2025-08-19 12:27:45,343 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics
+2025-08-19 12:27:47,902 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education
+2025-08-19 12:27:50,146 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/366861/olympic-champions-sifan-and-tebogo-named-athletes
+2025-08-19 12:27:52,501 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/354184/tebogo-delivers-olympic-glory-for-africa-and-late
+2025-08-19 12:27:54,897 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353780/sifan-hassan-from-shy-refugee-to-olympic
+2025-08-19 12:27:57,421 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics/389334/bnp-wants-july-charter-via-parliament-not
+2025-08-19 12:27:59,870 - INFO - Crawling: https://www.dhakatribune.com/opinion/op-ed/389298/bangladesh%E2%80%99s-textbooks-were-always-political
+2025-08-19 12:28:02,238 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353713/alfred-overcomes-obstacles-to-be-crowned-olympic
+2025-08-19 12:28:04,806 - INFO - Crawling: https://www.dhakatribune.com/business/banks
+2025-08-19 12:28:07,138 - INFO - Crawling: https://www.dhakatribune.com/education
+2025-08-19 12:28:09,870 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353838/kenya-s-chebet-wins-olympic-5-000m-gold
+2025-08-19 12:28:12,139 - INFO - Crawling: https://www.dhakatribune.com/photo-gallery
+2025-08-19 12:28:14,865 - INFO - Crawling: https://www.dhakatribune.com/sport/football/388476/bangladesh-drawn-with-china-in-afc-u17-asian-cup
+2025-08-19 12:28:17,190 - INFO - Crawling: https://www.dhakatribune.com/others
+2025-08-19 12:28:19,946 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388400/looking-at-elections-with-cautious-optimism
+2025-08-19 12:28:22,218 - INFO - Crawling: https://www.dhakatribune.com/others/special-supplements/377287/beyond-independence-bangladesh%E2%80%99s-quest-for
+2025-08-19 12:28:24,959 - INFO - Crawling: https://www.dhakatribune.com/seminars-and-interviews
+2025-08-19 12:28:27,254 - INFO - Crawling: https://www.dhakatribune.com/world/europe
+2025-08-19 12:28:29,573 - INFO - Crawling: https://www.dhakatribune.com/editorial
+2025-08-19 12:28:32,132 - INFO - Crawling: https://www.dhakatribune.com/sport/football/388255/frank-mill-1990-world-cup-winner-dies-aged-67
+2025-08-19 12:28:34,440 - INFO - Crawling: https://www.dhakatribune.com/others/368892/london-educators-holds-seminar-on-acca
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 12:28:43 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 361270
+[INFO] Running Python scrapper
+361270:C 19 Aug 2025 12:28:44.029 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+361270:C 19 Aug 2025 12:28:44.029 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=361270, just started
+361270:C 19 Aug 2025 12:28:44.029 * Configuration loaded
+361270:M 19 Aug 2025 12:28:44.029 * monotonic clock: POSIX clock_gettime
+361270:M 19 Aug 2025 12:28:44.030 * Running mode=standalone, port=6376.
+361270:M 19 Aug 2025 12:28:44.030 * Server initialized
+361270:M 19 Aug 2025 12:28:44.030 * Loading RDB produced by version 7.2.4
+361270:M 19 Aug 2025 12:28:44.030 * RDB age 9 seconds
+361270:M 19 Aug 2025 12:28:44.030 * RDB memory usage when created 0.94 Mb
+361270:M 19 Aug 2025 12:28:44.031 * Done loading RDB, keys loaded: 26, keys expired: 0.
+361270:M 19 Aug 2025 12:28:44.031 * DB loaded from disk: 0.000 seconds
+361270:M 19 Aug 2025 12:28:44.031 * Ready to accept connections tcp
+2025-08-19 12:28:44,196 - INFO - Starting web scraper...
+2025-08-19 12:28:44,196 - INFO - Loaded 1 base URLs
+2025-08-19 12:28:44,196 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:28:44,196 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:28:44,196 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:28:46,865 - INFO - Crawling completed. Discovered 1 URLs for www.dhakatribune.com
+2025-08-19 12:28:46,865 - INFO - Discovered 1 URLs to scrape
+2025-08-19 12:28:46,865 - INFO - Phase 2: Scraping content...
+2025-08-19 12:28:46,865 - INFO - Starting to scrape 1 URLs
+2025-08-19 12:28:46,865 - INFO - Progress: 1/1
+2025-08-19 12:28:46,866 - INFO - Scraping completed. Stats: {'success': 0, 'failed': 0, 'skipped': 1}
+2025-08-19 12:28:46,866 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 12:28:46,867 - INFO - URLs discovered: 1
+2025-08-19 12:28:46,867 - INFO - Successfully scraped: 0
+2025-08-19 12:28:46,867 - INFO - Failed: 0
+2025-08-19 12:28:46,867 - INFO - Skipped (already scraped): 1
+2025-08-19 12:28:46,867 - INFO - Total URLs in database: 25
+[OK] Python scrapper finished successfully
+[INFO] Stopping Redis server (PID 361270)
+361270:signal-handler (1755584926) Received SIGTERM scheduling shutdown...
+361270:M 19 Aug 2025 12:28:46.940 * User requested shutdown...
+361270:M 19 Aug 2025 12:28:46.940 * Saving the final RDB snapshot before exiting.
+361270:M 19 Aug 2025 12:28:46.945 * DB saved on disk
+361270:M 19 Aug 2025 12:28:46.945 # Redis is now ready to exit, bye bye...
+--------------------------------
+=== Scrapper Script Completed ===
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 09:53:14 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 244668
+[INFO] Running Python scrapper
+244668:C 19 Aug 2025 21:53:14.779 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+244668:C 19 Aug 2025 21:53:14.779 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=244668, just started
+244668:C 19 Aug 2025 21:53:14.779 * Configuration loaded
+244668:M 19 Aug 2025 21:53:14.780 * monotonic clock: POSIX clock_gettime
+244668:M 19 Aug 2025 21:53:14.781 * Running mode=standalone, port=6376.
+244668:M 19 Aug 2025 21:53:14.782 * Server initialized
+244668:M 19 Aug 2025 21:53:14.782 * Loading RDB produced by version 7.2.4
+244668:M 19 Aug 2025 21:53:14.782 * RDB age 33868 seconds
+244668:M 19 Aug 2025 21:53:14.782 * RDB memory usage when created 1.01 Mb
+244668:M 19 Aug 2025 21:53:14.784 * Done loading RDB, keys loaded: 26, keys expired: 0.
+244668:M 19 Aug 2025 21:53:14.784 * DB loaded from disk: 0.002 seconds
+244668:M 19 Aug 2025 21:53:14.784 * Ready to accept connections tcp
+2025-08-19 21:53:15,109 - INFO - Starting web scraper...
+2025-08-19 21:53:15,110 - INFO - Loaded 1 base URLs
+2025-08-19 21:53:15,110 - INFO - Phase 1: Crawling URLs...
+2025-08-19 21:53:15,110 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 21:53:15,110 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 21:53:17,799 - INFO - Crawling completed. Discovered 1 URLs for www.dhakatribune.com
+2025-08-19 21:53:17,799 - INFO - Discovered 1 URLs to scrape
+2025-08-19 21:53:17,800 - INFO - Phase 2: Scraping content...
+2025-08-19 21:53:17,800 - INFO - Starting to scrape 1 URLs
+2025-08-19 21:53:17,800 - INFO - Progress: 1/1
+2025-08-19 21:53:17,802 - INFO - Scraping completed. Stats: {'success': 0, 'failed': 0, 'skipped': 1}
+2025-08-19 21:53:17,809 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 21:53:17,810 - INFO - URLs discovered: 1
+2025-08-19 21:53:17,810 - INFO - Successfully scraped: 0
+2025-08-19 21:53:17,811 - INFO - Failed: 0
+2025-08-19 21:53:17,811 - INFO - Skipped (already scraped): 1
+2025-08-19 21:53:17,811 - INFO - Total URLs in database: 25
+[OK] Python scrapper finished successfully
+[INFO] Stopping Redis server (PID 244668)
+244668:signal-handler (1755618797) Received SIGTERM scheduling shutdown...
+244668:M 19 Aug 2025 21:53:17.996 * User requested shutdown...
+244668:M 19 Aug 2025 21:53:17.996 * Saving the final RDB snapshot before exiting.
+244668:M 19 Aug 2025 21:53:18.002 * DB saved on disk
+244668:M 19 Aug 2025 21:53:18.002 # Redis is now ready to exit, bye bye...
+--------------------------------
+=== Scrapper Script Completed ===
+=== Starting Scrapper Script ===
+Timestamp: Tue Aug 19 09:53:39 PM +06 2025
+--------------------------------
+[INFO] Sourcing conda.sh
+[INFO] Activating conda environment: scrapper-env
+[OK] Conda environment activated
+[INFO] Starting Redis server on port 6376
+[OK] Redis server started with PID 245231
+[INFO] Running Python scrapper
+245231:C 19 Aug 2025 21:53:40.139 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+245231:C 19 Aug 2025 21:53:40.139 * Redis version=7.2.4, bits=64, commit=6ede4aa1, modified=1, pid=245231, just started
+245231:C 19 Aug 2025 21:53:40.139 * Configuration loaded
+245231:M 19 Aug 2025 21:53:40.139 * monotonic clock: POSIX clock_gettime
+245231:M 19 Aug 2025 21:53:40.140 * Running mode=standalone, port=6376.
+245231:M 19 Aug 2025 21:53:40.141 * Server initialized
+245231:M 19 Aug 2025 21:53:40.141 * Loading RDB produced by version 7.2.4
+245231:M 19 Aug 2025 21:53:40.141 * RDB age 23 seconds
+245231:M 19 Aug 2025 21:53:40.141 * RDB memory usage when created 1.01 Mb
+245231:M 19 Aug 2025 21:53:40.141 * Done loading RDB, keys loaded: 26, keys expired: 0.
+245231:M 19 Aug 2025 21:53:40.141 * DB loaded from disk: 0.001 seconds
+245231:M 19 Aug 2025 21:53:40.141 * Ready to accept connections tcp
+2025-08-19 21:53:40,381 - INFO - Starting web scraper...
+2025-08-19 21:53:40,381 - INFO - Loaded 1 base URLs
+2025-08-19 21:53:40,381 - INFO - Phase 1: Crawling URLs...
+2025-08-19 21:53:40,382 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 21:53:40,382 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 21:53:43,064 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:53:46,190 - INFO - Crawling: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:53:48,702 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:53:51,746 - INFO - Crawling: https://www.dhakatribune.com/world
+2025-08-19 21:53:54,125 - INFO - Crawling: https://www.dhakatribune.com/business/banks
+2025-08-19 21:53:56,586 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:53:59,032 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:54:01,408 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:54:03,914 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:54:06,495 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:54:08,893 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:54:11,416 - INFO - Crawling: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:54:13,943 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:54:16,446 - INFO - Crawling: https://www.dhakatribune.com/brief
+2025-08-19 21:54:20,219 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:22,858 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:54:25,405 - INFO - Crawling: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:27,969 - INFO - Crawling: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:30,431 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:32,863 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-08-19 21:54:32,863 - INFO - Discovered 20 URLs to scrape
+2025-08-19 21:54:32,863 - INFO - Phase 2: Scraping content...
+2025-08-19 21:54:32,863 - INFO - Starting to scrape 20 URLs
+2025-08-19 21:54:32,863 - INFO - Progress: 1/20
+2025-08-19 21:54:32,865 - INFO - Scraping: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:34,249 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:35,250 - INFO - Progress: 2/20
+2025-08-19 21:54:35,251 - INFO - Scraping: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:36,678 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:37,679 - INFO - Progress: 3/20
+2025-08-19 21:54:37,679 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:38,935 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:39,936 - INFO - Progress: 4/20
+2025-08-19 21:54:39,937 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:54:41,400 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:54:42,401 - INFO - Progress: 5/20
+2025-08-19 21:54:42,402 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:43,834 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:44,835 - INFO - Progress: 6/20
+2025-08-19 21:54:44,835 - INFO - Scraping: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:54:46,243 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:54:47,244 - INFO - Progress: 7/20
+2025-08-19 21:54:47,245 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:54:49,018 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:54:50,019 - INFO - Progress: 8/20
+2025-08-19 21:54:50,020 - INFO - Scraping: https://www.dhakatribune.com/world
+2025-08-19 21:54:51,721 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world
+2025-08-19 21:54:52,722 - INFO - Progress: 9/20
+2025-08-19 21:54:52,722 - INFO - Scraping: https://www.dhakatribune.com/business/banks
+2025-08-19 21:54:54,488 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks
+2025-08-19 21:54:55,489 - INFO - Progress: 10/20
+2025-08-19 21:54:55,490 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:54:56,973 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:54:57,975 - INFO - Progress: 11/20
+2025-08-19 21:54:57,975 - INFO - Scraping: https://www.dhakatribune.com/brief
+2025-08-19 21:54:59,588 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief
+2025-08-19 21:55:00,589 - INFO - Progress: 12/20
+2025-08-19 21:55:00,589 - INFO - Scraping: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:55:02,090 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:55:03,091 - INFO - Progress: 13/20
+2025-08-19 21:55:03,092 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:55:04,992 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:55:05,994 - INFO - Progress: 14/20
+2025-08-19 21:55:05,994 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:55:07,475 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:55:08,476 - INFO - Progress: 15/20
+2025-08-19 21:55:08,477 - INFO - Scraping: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:55:10,014 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:55:11,015 - INFO - Progress: 16/20
+2025-08-19 21:55:11,016 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:55:12,650 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:55:13,650 - INFO - Progress: 17/20
+2025-08-19 21:55:13,651 - INFO - Progress: 18/20
+2025-08-19 21:55:13,651 - INFO - Scraping: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:55:15,164 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:55:16,165 - INFO - Progress: 19/20
+2025-08-19 21:55:16,165 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:55:17,810 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:55:18,811 - INFO - Progress: 20/20
+2025-08-19 21:55:18,812 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:55:20,394 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:55:21,395 - INFO - Scraping completed. Stats: {'success': 19, 'failed': 0, 'skipped': 1}
+2025-08-19 21:55:21,396 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 21:55:21,396 - INFO - URLs discovered: 20
+2025-08-19 21:55:21,396 - INFO - Successfully scraped: 19
+2025-08-19 21:55:21,396 - INFO - Failed: 0
+2025-08-19 21:55:21,396 - INFO - Skipped (already scraped): 1
+2025-08-19 21:55:21,396 - INFO - Total URLs in database: 44
+[OK] Python scrapper finished successfully
+[INFO] Stopping Redis server (PID 245231)
+245231:signal-handler (1755618921) Received SIGTERM scheduling shutdown...
+245231:M 19 Aug 2025 21:55:21.568 * User requested shutdown...
+245231:M 19 Aug 2025 21:55:21.568 * Saving the final RDB snapshot before exiting.
+245231:M 19 Aug 2025 21:55:21.576 * DB saved on disk
+245231:M 19 Aug 2025 21:55:21.576 # Redis is now ready to exit, bye bye...
+--------------------------------
+=== Scrapper Script Completed ===

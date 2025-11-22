@@ -1,0 +1,1259 @@
+2025-08-19 10:23:19,961 - ERROR - Failed to connect to Redis. Please check your configuration.
+2025-08-19 12:12:39,475 - ERROR - Failed to connect to Redis. Please check your configuration.
+2025-08-19 12:13:50,132 - INFO - Starting web scraper...
+2025-08-19 12:13:50,132 - INFO - Loaded 3 base URLs
+2025-08-19 12:13:50,132 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:13:50,132 - INFO - Starting crawl of domain: example.com
+2025-08-19 12:13:50,132 - INFO - Crawling: https://example.com
+2025-08-19 12:13:53,840 - INFO - Crawling completed. Discovered 1 URLs for example.com
+2025-08-19 12:13:53,840 - INFO - Starting crawl of domain: python.org
+2025-08-19 12:13:53,840 - INFO - Crawling: https://python.org
+2025-08-19 12:13:57,631 - INFO - Crawling: https://python.org/community/sigs/
+2025-08-19 12:13:59,966 - INFO - Crawling: https://python.org/about/apps/
+2025-08-19 12:14:02,881 - INFO - Crawling: https://python.org/about/gettingstarted/
+2025-08-19 12:14:05,615 - INFO - Crawling: https://python.org/about/help/
+2025-08-19 12:14:08,425 - INFO - Crawling: https://python.org/community/forums/
+2025-08-19 12:14:12,946 - INFO - Crawling: https://python.org/success-stories/category/arts/
+2025-08-19 12:14:16,615 - INFO - Crawling: https://python.org/psf/annual-report/2024/
+2025-08-19 12:14:19,006 - INFO - Crawling: https://python.org/community/workshops/
+2025-08-19 12:14:21,554 - INFO - Crawling: https://python.org/success-stories/category/government/
+2025-08-19 12:14:24,125 - INFO - Crawling: https://python.org/success-stories/saving-the-world-with-open-data-and-python/
+2025-08-19 12:14:27,243 - INFO - Crawling: https://python.org/events/python-events/2071/
+2025-08-19 12:14:30,087 - INFO - Crawling: https://python.org/events/python-events/past/
+2025-08-19 12:14:32,975 - INFO - Crawling: https://python.org/download/alternatives
+2025-08-19 12:14:38,096 - INFO - Crawling: https://python.org/psf/newsletter/
+2025-08-19 12:14:40,713 - INFO - Crawling: https://python.org/community/awards
+2025-08-19 12:14:44,548 - INFO - Crawling: https://python.org/events/python-events/2036/
+2025-08-19 12:14:48,231 - INFO - Crawling: https://python.org/community/sigs/current/db-sig
+2025-08-19 12:14:51,461 - INFO - Crawling: https://python.org/community/sigs/current/capi-sig
+2025-08-19 12:14:54,712 - INFO - Crawling: https://python.org/events/python-user-group/2091/
+2025-08-19 12:14:57,847 - INFO - Crawling: https://python.org/community/lists/#clpa
+2025-08-19 12:15:00,580 - INFO - Crawling: https://python.org/events/python-events/2011/
+2025-08-19 12:15:03,542 - INFO - Crawling: https://python.org/success-stories/category/software-development/
+2025-08-19 12:15:05,961 - INFO - Crawling: https://python.org/community/sigs/current/meta-sig
+2025-08-19 12:15:10,659 - INFO - Crawling: https://python.org/dev/core-mentorship/
+2025-08-19 12:15:13,251 - INFO - Crawling: https://python.org/success-stories/building-an-online-pharmacy-marketplace-with-python/
+2025-08-19 12:15:16,007 - INFO - Crawling: https://python.org/about/
+2025-08-19 12:15:18,340 - INFO - Crawling: https://python.org/success-stories/how-we-created-a-python-development-framework-for-non-developers/
+2025-08-19 12:15:21,405 - INFO - Crawling: https://python.org/events/python-events/2009/
+2025-08-19 12:15:24,473 - INFO - Crawling: https://python.org/psf/membership/
+2025-08-19 12:15:27,752 - INFO - Crawling: https://python.org/jobs/
+2025-08-19 12:15:31,025 - INFO - Crawling: https://python.org/psf/conduct/
+2025-08-19 12:15:34,617 - INFO - Crawling: https://python.org/psf/Legal-Statements/
+2025-08-19 12:15:36,665 - ERROR - Failed to fetch https://python.org/psf/Legal-Statements/: 404 Client Error: Not Found for url: https://www.python.org/psf/Legal-Statements/
+2025-08-19 12:15:36,665 - ERROR - Failed to crawl https://python.org/psf/Legal-Statements/: 404 Client Error: Not Found for url: https://www.python.org/psf/Legal-Statements/
+2025-08-19 12:15:36,665 - INFO - Crawling: https://python.org/events/python-user-group/
+2025-08-19 12:15:39,533 - INFO - Crawling: https://python.org/jobs/7941/
+2025-08-19 12:15:42,250 - INFO - Crawling: https://python.org/jobs/7926/
+2025-08-19 12:15:46,094 - INFO - Crawling: https://python.org/psf/membership-faq
+2025-08-19 12:15:49,367 - INFO - Crawling: https://python.org/users/membership/
+2025-08-19 12:15:52,286 - INFO - Crawling: https://python.org/events/python-events/locations/1491/
+2025-08-19 12:15:58,026 - INFO - Crawling: https://python.org/downloads/windows/
+2025-08-19 12:16:00,930 - INFO - Crawling: https://python.org/community/sigs/current/i18n-sig
+2025-08-19 12:16:04,980 - INFO - Crawling: https://python.org/downloads/release/python-3112/
+2025-08-19 12:16:08,408 - INFO - Crawling: https://python.org/downloads/release/python-3120b4/
+2025-08-19 12:16:10,884 - INFO - Crawling: https://python.org/downloads/release/python-3100b3/
+2025-08-19 12:16:13,300 - INFO - Crawling: https://python.org/downloads/release/python-380a2/
+2025-08-19 12:16:15,730 - INFO - Crawling: https://python.org/success-stories/category/engineering/
+2025-08-19 12:16:18,365 - INFO - Crawling: https://python.org/downloads/release/python-3110rc2/
+2025-08-19 12:16:21,225 - INFO - Crawling: https://python.org/downloads/release/python-3100b1/
+2025-08-19 12:16:23,611 - INFO - Crawling: https://python.org/downloads/release/python-3140b3/
+2025-08-19 12:16:25,836 - INFO - Crawling: https://python.org/downloads/release/python-350a3/
+2025-08-19 12:16:28,890 - INFO - Crawling: https://python.org/psf-landing/
+2025-08-19 12:16:31,755 - INFO - Crawling completed. Discovered 50 URLs for python.org
+2025-08-19 12:16:31,755 - INFO - Starting crawl of domain: github.com
+2025-08-19 12:16:31,755 - INFO - Crawling: https://github.com
+2025-08-19 12:16:34,763 - INFO - Crawling: https://github.com/security/advanced-security/software-supply-chain
+2025-08-19 12:16:37,401 - INFO - Crawling: https://github.com/resources/articles/security
+2025-08-19 12:16:39,874 - INFO - Crawling: https://github.com/solutions/use-case/devops
+2025-08-19 12:16:42,541 - INFO - Crawling: https://github.com/customer-stories
+2025-08-19 12:16:45,104 - INFO - Crawling: https://github.com/customer-stories/team?industry=Food%2B%2526%2BBeverage#browse
+2025-08-19 12:16:48,992 - INFO - Crawling: https://github.com/github-copilot/pro
+2025-08-19 12:16:51,511 - INFO - Crawling: https://github.com/resources/articles/software-development
+2025-08-19 12:16:54,374 - INFO - Crawling: https://github.com/customer-stories/wealthsimple
+2025-08-19 12:16:56,947 - INFO - Crawling: https://github.com/customer-stories/netdata
+2025-08-19 12:16:59,418 - INFO - Crawling: https://github.com/about/diversity
+2025-08-19 12:17:02,191 - INFO - Crawling: https://github.com/topics
+2025-08-19 12:17:04,746 - INFO - Crawling: https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fcustomer-stories%2Fteam%3Findustry%3DFood%252B%252526%252BBeverage
+2025-08-19 12:17:07,127 - INFO - Crawling: https://github.com/features/models
+2025-08-19 12:17:09,689 - INFO - Crawling: https://github.com/enterprise
+2025-08-19 12:17:12,824 - INFO - Crawling: https://github.com/features/ai
+2025-08-19 12:17:15,417 - INFO - Crawling: https://github.com/customer-stories/team?region=Middle%2BEast%2B%2526%2BAfrica#browse
+2025-08-19 12:17:18,488 - INFO - Crawling: https://github.com/social-impact?locale=en-US
+2025-08-19 12:17:21,421 - INFO - Crawling: https://github.com/marketplace/actions/setup-node-js-environment
+2025-08-19 12:17:24,072 - INFO - Crawling: https://github.com/marketplace?type=models&locale=en-US
+2025-08-19 12:17:28,499 - INFO - Crawling: https://github.com/enterprise/data-residency?locale=en-US
+2025-08-19 12:17:31,374 - INFO - Crawling: https://github.com/joshmgross
+2025-08-19 12:17:34,005 - INFO - Crawling: https://github.com/customer-stories/team?size=Enterprise#browse
+2025-08-19 12:17:36,923 - INFO - Crawling: https://github.com/customer-stories/enterprise?industry=Education#browse
+2025-08-19 12:17:39,987 - INFO - Crawling: https://github.com/IvanZosimov
+2025-08-19 12:17:42,656 - INFO - Crawling: https://github.com/resources/articles/software-development?page=1
+2025-08-19 12:17:45,518 - INFO - Crawling: https://github.com/customer-stories/team?industry=Food%2B%2526%2BBeverage&size=Enterprise#browse
+2025-08-19 12:17:48,113 - INFO - Crawling: https://github.com/joshmgross?achievement=yolo&tab=achievements
+2025-08-19 12:17:50,882 - INFO - Crawling: https://github.com/jacobwgillespie
+2025-08-19 12:17:53,488 - INFO - Crawling: https://github.com/customer-stories/enterprise?feature=All&industry=Education#browse
+2025-08-19 12:17:56,577 - INFO - Crawling: https://github.com/customer-stories/team?industry=Food%2B%2526%2BBeverage&region=All#browse
+2025-08-19 12:17:59,338 - INFO - Crawling: https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Fgithub-copilot%2Fpro&source=header
+2025-08-19 12:18:01,971 - INFO - Crawling: https://github.com/actions/reusable-workflows/stargazers
+2025-08-19 12:18:04,667 - INFO - Crawling: https://github.com/customer-stories/team?industry=Food%2B%2526%2BBeverage&region=Asia%2BPacific&size=Enterprise#browse
+2025-08-19 12:18:07,342 - INFO - Crawling: https://github.com/resources/articles
+2025-08-19 12:18:10,258 - INFO - Crawling: https://github.com/topics/code-quality
+2025-08-19 12:18:13,821 - INFO - Crawling: https://github.com/customer-stories/enterprise?feature=All#browse
+2025-08-19 12:18:16,552 - INFO - Crawling: https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fenterprise
+2025-08-19 12:18:19,053 - INFO - Crawling: https://github.com/topics/typing
+2025-08-19 12:18:22,457 - INFO - Crawling: https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Fcustomer-stories%2Fteam&source=header
+2025-08-19 12:18:25,164 - INFO - Crawling: https://github.com/customer-stories/team?feature=GitHub%2BExpert%2BServices&industry=Food%2B%2526%2BBeverage&region=Asia%2BPacific&size=Enterprise#browse
+2025-08-19 12:18:27,905 - INFO - Crawling: https://github.com/joshmgross?tab=followers
+2025-08-19 12:18:30,908 - INFO - Crawling: https://github.com/customer-stories/enterprise?feature=All&size=Startup#browse
+2025-08-19 12:18:33,750 - INFO - Crawling: https://github.com/brcrista
+2025-08-19 12:18:36,419 - INFO - Crawling: https://github.com/python/mypy
+2025-08-19 12:18:39,609 - INFO - Crawling: https://github.com/customer-stories/team?feature=GitHub%2BDiscussions&industry=Food%2B%2526%2BBeverage&region=All#browse
+2025-08-19 12:18:42,342 - INFO - Crawling: https://github.com/account/organizations/new?plan=free&ref_cta=Create+a+free+organization&ref_loc=Footer+cards&ref_page=%2Fcustomer-stories%2Fwealthsimple
+2025-08-19 12:18:45,369 - INFO - Crawling: https://github.com/topics/control-flow-analysis
+2025-08-19 12:18:48,673 - INFO - Crawling: https://github.com/topics/tailwindcss
+2025-08-19 12:21:24,621 - INFO - Starting web scraper...
+2025-08-19 12:21:24,621 - INFO - Loaded 3 base URLs
+2025-08-19 12:21:24,621 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:21:24,621 - INFO - Starting crawl of domain: example.com
+2025-08-19 12:21:24,621 - INFO - Crawling: https://example.com
+2025-08-19 12:21:27,776 - INFO - Crawling completed. Discovered 1 URLs for example.com
+2025-08-19 12:21:27,776 - INFO - Starting crawl of domain: python.org
+2025-08-19 12:21:27,776 - INFO - Crawling: https://python.org
+2025-08-19 12:24:37,082 - INFO - Starting web scraper...
+2025-08-19 12:24:37,082 - INFO - Loaded 1 base URLs
+2025-08-19 12:24:37,082 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:24:37,082 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:24:37,082 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:24:39,305 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment
+2025-08-19 12:24:42,794 - INFO - Crawling: https://www.dhakatribune.com/feature
+2025-08-19 12:24:45,119 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:24:47,387 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:24:49,736 - INFO - Crawling: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:24:52,494 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:24:54,836 - INFO - Crawling: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:24:57,401 - INFO - Crawling: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:24:59,863 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:25:02,326 - INFO - Crawling: https://www.dhakatribune.com/topic
+2025-08-19 12:25:04,556 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+2025-08-19 12:25:06,838 - INFO - Crawling: https://www.dhakatribune.com/sport
+2025-08-19 12:25:09,384 - INFO - Crawling: https://www.dhakatribune.com/business
+2025-08-19 12:25:11,857 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389346/met-office-predicts-rain-across-country
+2025-08-19 12:25:14,297 - INFO - Crawling: https://www.dhakatribune.com/author/liakat-ali-badal
+2025-08-19 12:25:16,658 - INFO - Crawling: https://www.dhakatribune.com/opinion/op-ed/389348/the-alaska-table-where-thawing-ground-rewrites
+2025-08-19 12:25:18,869 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/389266/afghans-to-host-tigers-after-asia-cup
+2025-08-19 12:25:21,149 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389154/one-bank-holds-26th-agm
+2025-08-19 12:25:23,366 - INFO - Crawling: https://www.dhakatribune.com/sport/football/389331/alonso-says-no-excuses-as-real-prepare-for-laliga
+2025-08-19 12:25:25,843 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/338911/january-was-world-s-warmest-on-record-eu
+2025-08-19 12:25:28,080 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/377765/mild-heat-wave-sweeps-over-some-districts
+2025-08-19 12:25:30,326 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/377899/sarjis-committed-to-entering-parliament-through
+2025-08-19 12:25:32,688 - INFO - Crawling: https://www.dhakatribune.com/author/unb1
+2025-08-19 12:25:35,405 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/386951/teesta-water-may-cross-danger-level-raising-fears
+2025-08-19 12:25:37,691 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389015/%E2%80%98astha%E2%80%99-app-achieves-major-milestone-with-1m-users
+2025-08-19 12:25:39,927 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/384490/oc-transferred-after-outcry-over-rokeya-university
+2025-08-19 12:25:42,182 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/384327/protest-rally-at-begum-rokeya-university-demanding
+2025-08-19 12:25:44,709 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/bangladesh-environment/389064/rain-likely-across-country
+2025-08-19 12:25:46,963 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/technology/363660/folding-phones-a-game-changer-or-just-a-gimmick
+2025-08-19 12:25:49,208 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/385743/3-teenagers-die-after-drowning-in-rangpur
+2025-08-19 12:25:51,773 - INFO - Crawling: https://www.dhakatribune.com/topic/flood
+2025-08-19 12:25:54,228 - INFO - Crawling: https://www.dhakatribune.com/topic/sarjis-alam
+2025-08-19 12:25:56,692 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389338/interns%E2%80%99-strike-at-sbmch-enters-day-2
+2025-08-19 12:25:59,144 - INFO - Crawling: https://www.dhakatribune.com/financial-markets
+2025-08-19 12:26:02,762 - INFO - Crawling: https://www.dhakatribune.com/author/saudia-afrin-12
+2025-08-19 12:26:05,182 - INFO - Crawling: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:07,704 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:10,216 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:12,661 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:15,126 - INFO - Crawling: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:17,357 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:19,623 - INFO - Crawling: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:21,937 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:24,334 - INFO - Crawling: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:26:26,618 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:26:28,900 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:26:31,193 - INFO - Crawling: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:26:33,562 - INFO - Crawling: https://www.dhakatribune.com/archive
+2025-08-19 12:26:36,002 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:26:38,506 - INFO - Crawling completed. Discovered 50 URLs for www.dhakatribune.com
+2025-08-19 12:26:38,506 - INFO - Discovered 50 URLs to scrape
+2025-08-19 12:26:38,506 - INFO - Phase 2: Scraping content...
+2025-08-19 12:26:38,506 - INFO - Starting to scrape 50 URLs
+2025-08-19 12:26:38,506 - INFO - Progress: 1/50
+2025-08-19 12:26:38,508 - INFO - Scraping: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:39,689 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/xabi-alonso
+2025-08-19 12:26:40,689 - INFO - Progress: 2/50
+2025-08-19 12:26:40,690 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:41,793 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/388300/heavy-rains-may-trigger-flashflood-in-7-districts
+2025-08-19 12:26:42,793 - INFO - Progress: 3/50
+2025-08-19 12:26:42,794 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:43,884 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389151/bangladesh%E2%80%99s-disabled-struggle-to-survive-natural
+2025-08-19 12:26:44,886 - INFO - Progress: 4/50
+2025-08-19 12:26:44,886 - INFO - Scraping: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:46,083 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/cricket/389120/smith-eager-for-ashes-after-england-india-series
+2025-08-19 12:26:47,084 - INFO - Progress: 5/50
+2025-08-19 12:26:47,085 - INFO - Scraping: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:48,141 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/science-technology-environment/367928/iub-astronomer-publishes-groundbreaking-research
+2025-08-19 12:26:49,142 - INFO - Progress: 6/50
+2025-08-19 12:26:49,143 - INFO - Scraping: https://www.dhakatribune.com/feature
+2025-08-19 12:26:50,675 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature
+2025-08-19 12:26:51,676 - INFO - Progress: 7/50
+2025-08-19 12:26:51,677 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:52,851 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/foreign-affairs/389241/palestinian-envoy-expresses-gratitude-to
+2025-08-19 12:26:53,853 - INFO - Progress: 8/50
+2025-08-19 12:26:53,854 - INFO - Scraping: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:55,002 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/football/384408/ill-mbappe-out-of-second-club-world-cup-clash
+2025-08-19 12:26:56,004 - INFO - Progress: 9/50
+2025-08-19 12:26:56,005 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:57,080 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/378049/chief-justice-offers-prayers-at-abu-sayed%E2%80%99s-grave
+2025-08-19 12:26:58,082 - INFO - Progress: 10/50
+2025-08-19 12:26:58,082 - INFO - Scraping: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:26:59,597 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/south-asia
+2025-08-19 12:27:00,598 - INFO - Progress: 11/50
+2025-08-19 12:27:00,599 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:27:01,661 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/386039/flood-response-measures-discussed-by-advisory
+2025-08-19 12:27:02,661 - INFO - Progress: 12/50
+2025-08-19 12:27:02,662 - INFO - Scraping: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:03,869 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:04,870 - INFO - Progress: 13/50
+2025-08-19 12:27:04,871 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:27:06,348 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389042/four-remanded-for-mob-lynching-in-rangpur
+2025-08-19 12:27:07,350 - INFO - Progress: 14/50
+2025-08-19 12:27:07,351 - INFO - Scraping: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:27:08,605 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/magazine/avenue-t/251953/the-unseen-impact-of-climate-change
+2025-08-19 12:27:09,606 - INFO - Progress: 15/50
+2025-08-19 12:27:09,607 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:27:10,885 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/crime
+2025-08-19 12:27:11,886 - INFO - Progress: 16/50
+2025-08-19 12:27:11,887 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:27:13,455 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/crime/387809/ict-to-decide-on-abu-sayed-murder-indictments-on
+2025-08-19 12:27:14,456 - INFO - Progress: 17/50
+2025-08-19 12:27:14,457 - INFO - Scraping: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:27:15,893 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature/388587/unheard-across-oceans
+2025-08-19 12:27:16,894 - INFO - Progress: 18/50
+2025-08-19 12:27:16,894 - INFO - Scraping: https://www.dhakatribune.com/archive
+2025-08-19 12:27:18,337 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/archive
+2025-08-19 12:27:19,339 - INFO - Progress: 19/50
+2025-08-19 12:27:19,340 - INFO - Scraping: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:27:20,782 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/rangpur
+2025-08-19 12:27:21,783 - INFO - Progress: 20/50
+2025-08-19 12:27:21,784 - INFO - Scraping: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:27:23,029 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature/243085/how-cities-are-taking-centre-stage-as-characters
+2025-08-19 12:27:24,029 - INFO - Progress: 21/50
+2025-08-19 12:27:24,030 - INFO - Scraping: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:27:25,275 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/science-technology-environment/science/332482/study-70%25-of-bacteria-found-in-nature-resistant
+2025-08-19 12:27:26,275 - INFO - Progress: 22/50
+2025-08-19 12:27:26,276 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:27:27,555 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/382783/attack-on-gm-quader-s-residence-army-questions
+2025-08-19 12:27:28,556 - INFO - Progress: 23/50
+2025-08-19 12:27:28,556 - INFO - Scraping: https://www.dhakatribune.com/topic
+2025-08-19 12:27:29,891 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic
+2025-08-19 12:27:30,891 - INFO - Progress: 24/50
+2025-08-19 12:27:30,892 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:27:32,154 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389342/much-awaited-3rd-teesta-bridge-to-open-on
+2025-08-19 12:27:33,156 - INFO - Progress: 25/50
+2025-08-19 12:27:33,157 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+2025-08-19 12:27:34,609 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/378542/gazan-student-in-rangpur-every-moment-in-gaza
+2025-08-19 12:27:38,008 - INFO - Starting web scraper...
+2025-08-19 12:27:38,008 - INFO - Loaded 1 base URLs
+2025-08-19 12:27:38,008 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:27:38,008 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:27:38,008 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:27:40,520 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 12:27:42,832 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388700/turning-over-a-new-leaf
+2025-08-19 12:27:45,343 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics
+2025-08-19 12:27:47,902 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education
+2025-08-19 12:27:50,146 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/366861/olympic-champions-sifan-and-tebogo-named-athletes
+2025-08-19 12:27:52,501 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/354184/tebogo-delivers-olympic-glory-for-africa-and-late
+2025-08-19 12:27:54,897 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353780/sifan-hassan-from-shy-refugee-to-olympic
+2025-08-19 12:27:57,421 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics/389334/bnp-wants-july-charter-via-parliament-not
+2025-08-19 12:27:59,870 - INFO - Crawling: https://www.dhakatribune.com/opinion/op-ed/389298/bangladesh%E2%80%99s-textbooks-were-always-political
+2025-08-19 12:28:02,238 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353713/alfred-overcomes-obstacles-to-be-crowned-olympic
+2025-08-19 12:28:04,806 - INFO - Crawling: https://www.dhakatribune.com/business/banks
+2025-08-19 12:28:07,138 - INFO - Crawling: https://www.dhakatribune.com/education
+2025-08-19 12:28:09,870 - INFO - Crawling: https://www.dhakatribune.com/sport/athletics/353838/kenya-s-chebet-wins-olympic-5-000m-gold
+2025-08-19 12:28:12,139 - INFO - Crawling: https://www.dhakatribune.com/photo-gallery
+2025-08-19 12:28:14,865 - INFO - Crawling: https://www.dhakatribune.com/sport/football/388476/bangladesh-drawn-with-china-in-afc-u17-asian-cup
+2025-08-19 12:28:17,190 - INFO - Crawling: https://www.dhakatribune.com/others
+2025-08-19 12:28:19,946 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388400/looking-at-elections-with-cautious-optimism
+2025-08-19 12:28:22,218 - INFO - Crawling: https://www.dhakatribune.com/others/special-supplements/377287/beyond-independence-bangladesh%E2%80%99s-quest-for
+2025-08-19 12:28:24,959 - INFO - Crawling: https://www.dhakatribune.com/seminars-and-interviews
+2025-08-19 12:28:27,254 - INFO - Crawling: https://www.dhakatribune.com/world/europe
+2025-08-19 12:28:29,573 - INFO - Crawling: https://www.dhakatribune.com/editorial
+2025-08-19 12:28:32,132 - INFO - Crawling: https://www.dhakatribune.com/sport/football/388255/frank-mill-1990-world-cup-winner-dies-aged-67
+2025-08-19 12:28:34,440 - INFO - Crawling: https://www.dhakatribune.com/others/368892/london-educators-holds-seminar-on-acca
+2025-08-19 12:28:44,196 - INFO - Starting web scraper...
+2025-08-19 12:28:44,196 - INFO - Loaded 1 base URLs
+2025-08-19 12:28:44,196 - INFO - Phase 1: Crawling URLs...
+2025-08-19 12:28:44,196 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 12:28:44,196 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 12:28:46,865 - INFO - Crawling completed. Discovered 1 URLs for www.dhakatribune.com
+2025-08-19 12:28:46,865 - INFO - Discovered 1 URLs to scrape
+2025-08-19 12:28:46,865 - INFO - Phase 2: Scraping content...
+2025-08-19 12:28:46,865 - INFO - Starting to scrape 1 URLs
+2025-08-19 12:28:46,865 - INFO - Progress: 1/1
+2025-08-19 12:28:46,866 - INFO - Scraping completed. Stats: {'success': 0, 'failed': 0, 'skipped': 1}
+2025-08-19 12:28:46,866 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 12:28:46,867 - INFO - URLs discovered: 1
+2025-08-19 12:28:46,867 - INFO - Successfully scraped: 0
+2025-08-19 12:28:46,867 - INFO - Failed: 0
+2025-08-19 12:28:46,867 - INFO - Skipped (already scraped): 1
+2025-08-19 12:28:46,867 - INFO - Total URLs in database: 25
+2025-08-19 21:53:15,109 - INFO - Starting web scraper...
+2025-08-19 21:53:15,110 - INFO - Loaded 1 base URLs
+2025-08-19 21:53:15,110 - INFO - Phase 1: Crawling URLs...
+2025-08-19 21:53:15,110 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 21:53:15,110 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 21:53:17,799 - INFO - Crawling completed. Discovered 1 URLs for www.dhakatribune.com
+2025-08-19 21:53:17,799 - INFO - Discovered 1 URLs to scrape
+2025-08-19 21:53:17,800 - INFO - Phase 2: Scraping content...
+2025-08-19 21:53:17,800 - INFO - Starting to scrape 1 URLs
+2025-08-19 21:53:17,800 - INFO - Progress: 1/1
+2025-08-19 21:53:17,802 - INFO - Scraping completed. Stats: {'success': 0, 'failed': 0, 'skipped': 1}
+2025-08-19 21:53:17,809 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 21:53:17,810 - INFO - URLs discovered: 1
+2025-08-19 21:53:17,810 - INFO - Successfully scraped: 0
+2025-08-19 21:53:17,811 - INFO - Failed: 0
+2025-08-19 21:53:17,811 - INFO - Skipped (already scraped): 1
+2025-08-19 21:53:17,811 - INFO - Total URLs in database: 25
+2025-08-19 21:53:40,381 - INFO - Starting web scraper...
+2025-08-19 21:53:40,381 - INFO - Loaded 1 base URLs
+2025-08-19 21:53:40,381 - INFO - Phase 1: Crawling URLs...
+2025-08-19 21:53:40,382 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-19 21:53:40,382 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-19 21:53:43,064 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:53:46,190 - INFO - Crawling: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:53:48,702 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:53:51,746 - INFO - Crawling: https://www.dhakatribune.com/world
+2025-08-19 21:53:54,125 - INFO - Crawling: https://www.dhakatribune.com/business/banks
+2025-08-19 21:53:56,586 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:53:59,032 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:54:01,408 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:54:03,914 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:54:06,495 - INFO - Crawling: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:54:08,893 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:54:11,416 - INFO - Crawling: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:54:13,943 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:54:16,446 - INFO - Crawling: https://www.dhakatribune.com/brief
+2025-08-19 21:54:20,219 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:22,858 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:54:25,405 - INFO - Crawling: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:27,969 - INFO - Crawling: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:30,431 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:32,863 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-08-19 21:54:32,863 - INFO - Discovered 20 URLs to scrape
+2025-08-19 21:54:32,863 - INFO - Phase 2: Scraping content...
+2025-08-19 21:54:32,863 - INFO - Starting to scrape 20 URLs
+2025-08-19 21:54:32,863 - INFO - Progress: 1/20
+2025-08-19 21:54:32,865 - INFO - Scraping: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:34,249 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/transfer
+2025-08-19 21:54:35,250 - INFO - Progress: 2/20
+2025-08-19 21:54:35,251 - INFO - Scraping: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:36,678 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief/morning-brief/337237/morning-brief
+2025-08-19 21:54:37,679 - INFO - Progress: 3/20
+2025-08-19 21:54:37,679 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:38,935 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389353/patients-bear-the-brunt-as-sbmch-interns%E2%80%99-strike
+2025-08-19 21:54:39,936 - INFO - Progress: 4/20
+2025-08-19 21:54:39,937 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:54:41,400 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389408/man%E2%80%99s-body-recovered-from-bay-of-bengal-two-days
+2025-08-19 21:54:42,401 - INFO - Progress: 5/20
+2025-08-19 21:54:42,402 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:43,834 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389235/tension-erupts-at-barisal-sbmch-as-health-reform
+2025-08-19 21:54:44,835 - INFO - Progress: 6/20
+2025-08-19 21:54:44,835 - INFO - Scraping: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:54:46,243 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh
+2025-08-19 21:54:47,244 - INFO - Progress: 7/20
+2025-08-19 21:54:47,245 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:54:49,018 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389409/sbmch-interns-call-off-strike-after-arrest-of
+2025-08-19 21:54:50,019 - INFO - Progress: 8/20
+2025-08-19 21:54:50,020 - INFO - Scraping: https://www.dhakatribune.com/world
+2025-08-19 21:54:51,721 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world
+2025-08-19 21:54:52,722 - INFO - Progress: 9/20
+2025-08-19 21:54:52,722 - INFO - Scraping: https://www.dhakatribune.com/business/banks
+2025-08-19 21:54:54,488 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks
+2025-08-19 21:54:55,489 - INFO - Progress: 10/20
+2025-08-19 21:54:55,490 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:54:56,973 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/389398/41-additional-tax-commissioners-of-nbr-transferred
+2025-08-19 21:54:57,975 - INFO - Progress: 11/20
+2025-08-19 21:54:57,975 - INFO - Scraping: https://www.dhakatribune.com/brief
+2025-08-19 21:54:59,588 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief
+2025-08-19 21:55:00,589 - INFO - Progress: 12/20
+2025-08-19 21:55:00,589 - INFO - Scraping: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:55:02,090 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks/389385/pubali-bank-opens-green-road-sub-branch-for
+2025-08-19 21:55:03,091 - INFO - Progress: 13/20
+2025-08-19 21:55:03,092 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:55:04,992 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial
+2025-08-19 21:55:05,994 - INFO - Progress: 14/20
+2025-08-19 21:55:05,994 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:55:07,475 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/corruption/389406/acc-serves-notices-to-17-nbr-officials-seeking
+2025-08-19 21:55:08,476 - INFO - Progress: 15/20
+2025-08-19 21:55:08,477 - INFO - Scraping: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:55:10,014 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/banks/389211/ibtra-holds-5-day-workshop-for-bafeda
+2025-08-19 21:55:11,015 - INFO - Progress: 16/20
+2025-08-19 21:55:11,016 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:55:12,650 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/388177/transport-workers-in-sunamganj-withdraw-strike
+2025-08-19 21:55:13,650 - INFO - Progress: 17/20
+2025-08-19 21:55:13,651 - INFO - Progress: 18/20
+2025-08-19 21:55:13,651 - INFO - Scraping: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:55:15,164 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/national-board-of-revenue-nbr
+2025-08-19 21:55:16,165 - INFO - Progress: 19/20
+2025-08-19 21:55:16,165 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:55:17,810 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial/388797/empowering-the-youth-to-lead-the-nation
+2025-08-19 21:55:18,811 - INFO - Progress: 20/20
+2025-08-19 21:55:18,812 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:55:20,394 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/385113/interim-govt-warns-of-strict-action-against
+2025-08-19 21:55:21,395 - INFO - Scraping completed. Stats: {'success': 19, 'failed': 0, 'skipped': 1}
+2025-08-19 21:55:21,396 - INFO - === SCRAPING COMPLETED ===
+2025-08-19 21:55:21,396 - INFO - URLs discovered: 20
+2025-08-19 21:55:21,396 - INFO - Successfully scraped: 19
+2025-08-19 21:55:21,396 - INFO - Failed: 0
+2025-08-19 21:55:21,396 - INFO - Skipped (already scraped): 1
+2025-08-19 21:55:21,396 - INFO - Total URLs in database: 44
+2025-08-21 11:11:41,581 - INFO - Starting web scraper...
+2025-08-21 11:11:41,582 - INFO - Loaded 1 base URLs
+2025-08-21 11:11:41,582 - INFO - Phase 1: Crawling URLs...
+2025-08-21 11:11:41,582 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-21 11:11:41,582 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-21 11:11:44,442 - INFO - Crawling: https://www.dhakatribune.com/tribune-z
+2025-08-21 11:11:46,769 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education
+2025-08-21 11:11:49,231 - INFO - Crawling: https://www.dhakatribune.com/tribune-z/371874/loneliness-and-longing
+2025-08-21 11:11:51,689 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education/389243/planning-adviser-rabindra-university-to-get
+2025-08-21 11:11:53,966 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389518/army-chief-waker-uz-zaman-off-to-china
+2025-08-21 11:11:56,296 - INFO - Crawling: https://www.dhakatribune.com/
+2025-08-21 11:11:58,793 - INFO - Crawling: https://www.dhakatribune.com/topic/youth
+2025-08-21 11:12:01,083 - INFO - Crawling: https://www.dhakatribune.com/tribune-z/367913/pattern-recognition-in-life
+2025-08-21 11:12:03,692 - INFO - Crawling: https://www.dhakatribune.com/topic/mental-health
+2025-08-21 11:12:06,048 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389326/best-airmen-get-trophies-certificates-for-2024
+2025-08-21 11:12:08,590 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/health/380372/july-uprising-activist-finds-solace-through-free
+2025-08-21 11:12:10,945 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389506/ministry-of-finance-forms-committee-to-investigate
+2025-08-21 11:12:13,503 - INFO - Crawling: https://www.dhakatribune.com/showtime/389289/dhaka-doclab-s-9th-edition-concludes
+2025-08-21 11:12:15,961 - INFO - Crawling: https://www.dhakatribune.com/opinion/specials/346404/from-stigma-to-support
+2025-08-21 11:12:18,414 - INFO - Crawling: https://www.dhakatribune.com/topic/dt-12th-anniversary-supplement
+2025-08-21 11:12:20,874 - INFO - Crawling: https://www.dhakatribune.com/feature/health-wellness/387367/psychological-impact-of-premature-death-along-with
+2025-08-21 11:12:23,354 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education/388435/ewu-hosts-panel-discussion-on-harnessing
+2025-08-21 11:12:26,014 - INFO - Crawling: https://www.dhakatribune.com/tribune-z/370932/gaslighting-guilt-and-setting-boundaries-in
+2025-08-21 11:12:29,203 - INFO - Crawling: https://www.dhakatribune.com/tribune-z/366125/the-value-of-liberal-arts-education
+2025-08-21 11:12:31,735 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-08-21 11:12:31,735 - INFO - Discovered 20 URLs to scrape
+2025-08-21 11:12:31,736 - INFO - Phase 2: Scraping content...
+2025-08-21 11:12:31,736 - INFO - Starting to scrape 20 URLs
+2025-08-21 11:12:31,736 - INFO - Progress: 1/20
+2025-08-21 11:12:31,737 - INFO - Scraping: https://www.dhakatribune.com/tribune-z
+2025-08-21 11:12:32,995 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/tribune-z
+2025-08-21 11:12:33,997 - INFO - Progress: 2/20
+2025-08-21 11:12:33,998 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/education
+2025-08-21 11:12:35,071 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/education
+2025-08-21 11:12:36,073 - INFO - Progress: 3/20
+2025-08-21 11:12:36,073 - INFO - Scraping: https://www.dhakatribune.com/tribune-z/371874/loneliness-and-longing
+2025-08-21 11:12:37,410 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/tribune-z/371874/loneliness-and-longing
+2025-08-21 11:12:38,411 - INFO - Progress: 4/20
+2025-08-21 11:12:38,411 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/education/389243/planning-adviser-rabindra-university-to-get
+2025-08-21 11:12:39,465 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/education/389243/planning-adviser-rabindra-university-to-get
+2025-08-21 11:12:40,466 - INFO - Progress: 5/20
+2025-08-21 11:12:40,466 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389518/army-chief-waker-uz-zaman-off-to-china
+2025-08-21 11:12:41,755 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389518/army-chief-waker-uz-zaman-off-to-china
+2025-08-21 11:12:42,756 - INFO - Progress: 6/20
+2025-08-21 11:12:42,756 - INFO - Scraping: https://www.dhakatribune.com/
+2025-08-21 11:12:43,896 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/
+2025-08-21 11:12:44,897 - INFO - Progress: 7/20
+2025-08-21 11:12:44,898 - INFO - Scraping: https://www.dhakatribune.com/latest-news
+2025-08-21 11:12:46,220 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/latest-news
+2025-08-21 11:12:47,222 - INFO - Progress: 8/20
+2025-08-21 11:12:47,222 - INFO - Scraping: https://www.dhakatribune.com/topic/youth
+2025-08-21 11:12:48,893 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/youth
+2025-08-21 11:12:49,894 - INFO - Progress: 9/20
+2025-08-21 11:12:49,894 - INFO - Scraping: https://www.dhakatribune.com/tribune-z/366125/the-value-of-liberal-arts-education
+2025-08-21 11:12:51,230 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/tribune-z/366125/the-value-of-liberal-arts-education
+2025-08-21 11:12:52,231 - INFO - Progress: 10/20
+2025-08-21 11:12:52,232 - INFO - Scraping: https://www.dhakatribune.com/tribune-z/367913/pattern-recognition-in-life
+2025-08-21 11:12:53,672 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/tribune-z/367913/pattern-recognition-in-life
+2025-08-21 11:12:54,673 - INFO - Progress: 11/20
+2025-08-21 11:12:54,674 - INFO - Scraping: https://www.dhakatribune.com/topic/mental-health
+2025-08-21 11:12:55,838 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/mental-health
+2025-08-21 11:12:56,839 - INFO - Progress: 12/20
+2025-08-21 11:12:56,840 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389326/best-airmen-get-trophies-certificates-for-2024
+2025-08-21 11:12:57,932 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389326/best-airmen-get-trophies-certificates-for-2024
+2025-08-21 11:12:58,933 - INFO - Progress: 13/20
+2025-08-21 11:12:58,933 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/health/380372/july-uprising-activist-finds-solace-through-free
+2025-08-21 11:13:00,140 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/health/380372/july-uprising-activist-finds-solace-through-free
+2025-08-21 11:13:01,141 - INFO - Progress: 14/20
+2025-08-21 11:13:01,141 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389506/ministry-of-finance-forms-committee-to-investigate
+2025-08-21 11:13:02,587 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389506/ministry-of-finance-forms-committee-to-investigate
+2025-08-21 11:13:03,588 - INFO - Progress: 15/20
+2025-08-21 11:13:03,588 - INFO - Scraping: https://www.dhakatribune.com/showtime/389289/dhaka-doclab-s-9th-edition-concludes
+2025-08-21 11:13:04,708 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/showtime/389289/dhaka-doclab-s-9th-edition-concludes
+2025-08-21 11:13:05,709 - INFO - Progress: 16/20
+2025-08-21 11:13:05,710 - INFO - Scraping: https://www.dhakatribune.com/opinion/specials/346404/from-stigma-to-support
+2025-08-21 11:13:06,881 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/specials/346404/from-stigma-to-support
+2025-08-21 11:13:07,883 - INFO - Progress: 17/20
+2025-08-21 11:13:07,883 - INFO - Scraping: https://www.dhakatribune.com/topic/dt-12th-anniversary-supplement
+2025-08-21 11:13:09,052 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/dt-12th-anniversary-supplement
+2025-08-21 11:13:10,053 - INFO - Progress: 18/20
+2025-08-21 11:13:10,054 - INFO - Scraping: https://www.dhakatribune.com/feature/health-wellness/387367/psychological-impact-of-premature-death-along-with
+2025-08-21 11:13:11,181 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/feature/health-wellness/387367/psychological-impact-of-premature-death-along-with
+2025-08-21 11:13:12,183 - INFO - Progress: 19/20
+2025-08-21 11:13:12,183 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/education/388435/ewu-hosts-panel-discussion-on-harnessing
+2025-08-21 11:13:13,644 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/education/388435/ewu-hosts-panel-discussion-on-harnessing
+2025-08-21 11:13:14,646 - INFO - Progress: 20/20
+2025-08-21 11:13:14,646 - INFO - Scraping: https://www.dhakatribune.com/tribune-z/370932/gaslighting-guilt-and-setting-boundaries-in
+2025-08-21 11:13:15,887 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/tribune-z/370932/gaslighting-guilt-and-setting-boundaries-in
+2025-08-21 11:13:16,888 - INFO - Scraping completed. Stats: {'success': 20, 'failed': 0, 'skipped': 0}
+2025-08-21 11:13:16,889 - INFO - === SCRAPING COMPLETED ===
+2025-08-21 11:13:16,889 - INFO - URLs discovered: 20
+2025-08-21 11:13:16,889 - INFO - Successfully scraped: 20
+2025-08-21 11:13:16,889 - INFO - Failed: 0
+2025-08-21 11:13:16,889 - INFO - Skipped (already scraped): 0
+2025-08-21 11:13:16,889 - INFO - Total URLs in database: 20
+2025-08-21 13:07:28,026 - INFO - Starting web scraper...
+2025-08-21 13:07:28,027 - INFO - Loaded 1 base URLs
+2025-08-21 13:07:28,027 - INFO - Phase 1: Crawling URLs...
+2025-08-21 13:07:28,027 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-08-21 13:07:28,027 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-08-21 13:07:30,909 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial
+2025-08-21 13:07:33,241 - INFO - Crawling: https://www.dhakatribune.com/opinion/editorial/389293/the-case-for-green-shipbuilding
+2025-08-21 13:07:35,793 - INFO - Crawling: https://www.dhakatribune.com/archive
+2025-08-21 13:07:38,240 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389529/us-embassy-no-visas-issued-until-all-security
+2025-08-21 13:07:40,712 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389518/army-chief-waker-uz-zaman-off-to-china
+2025-08-21 13:07:43,046 - INFO - Crawling: https://www.dhakatribune.com/sport/football/389512/brazilian-goalkeeper-fabio-claims-world-record-for
+2025-08-21 13:07:45,415 - INFO - Crawling: https://www.dhakatribune.com/video
+2025-08-21 13:07:48,368 - INFO - Crawling: https://www.dhakatribune.com/video/369306/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE-%E0%A6%AB%E0%A6%96%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%8F-%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95
+2025-08-21 13:07:50,955 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/389517/dhaka%E2%80%99s-air-quality-continues-to-be-%E2%80%98moderate%E2%80%99
+2025-08-21 13:07:53,150 - INFO - Crawling: https://www.dhakatribune.com/magazine
+2025-08-21 13:07:57,887 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/389525/rucsu-election-deferred-nomination-distribution
+2025-08-21 13:08:00,353 - INFO - Crawling: https://www.dhakatribune.com/cdn-cgi/l/email-protection
+2025-08-21 13:08:02,482 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics
+2025-08-21 13:08:04,668 - INFO - Crawling: https://www.dhakatribune.com/sport
+2025-08-21 13:08:07,034 - INFO - Crawling: https://www.dhakatribune.com/video/372503/%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE
+2025-08-21 13:08:09,394 - INFO - Crawling: https://www.dhakatribune.com/world
+2025-08-21 13:08:11,496 - INFO - Crawling: https://www.dhakatribune.com/sport/football/389331/alonso-says-no-excuses-as-real-prepare-for-laliga
+2025-08-21 13:08:13,925 - INFO - Crawling: https://www.dhakatribune.com/author/tribune-editorial-1
+2025-08-21 13:08:16,693 - INFO - Crawling: https://www.dhakatribune.com/magazine/344133/%E2%80%98my-eid-will-begin-when-i-can-hold-my-daughter
+2025-08-21 13:08:19,164 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-08-21 13:08:19,164 - INFO - Discovered 20 URLs to scrape
+2025-08-21 13:08:19,165 - INFO - Phase 2: Scraping content...
+2025-08-21 13:08:19,165 - INFO - Starting to scrape 20 URLs
+2025-08-21 13:08:19,165 - INFO - Progress: 1/20
+2025-08-21 13:08:19,166 - INFO - Scraping: https://www.dhakatribune.com/sport/football/389331/alonso-says-no-excuses-as-real-prepare-for-laliga
+2025-08-21 13:08:20,301 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/football/389331/alonso-says-no-excuses-as-real-prepare-for-laliga
+2025-08-21 13:08:21,302 - INFO - Progress: 2/20
+2025-08-21 13:08:21,302 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial
+2025-08-21 13:08:22,780 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial
+2025-08-21 13:08:23,781 - INFO - Progress: 3/20
+2025-08-21 13:08:23,782 - INFO - Scraping: https://www.dhakatribune.com/author/tribune-editorial-1
+2025-08-21 13:08:25,021 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/author/tribune-editorial-1
+2025-08-21 13:08:26,023 - INFO - Progress: 4/20
+2025-08-21 13:08:26,023 - INFO - Scraping: https://www.dhakatribune.com/opinion/editorial/389293/the-case-for-green-shipbuilding
+2025-08-21 13:08:27,378 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/editorial/389293/the-case-for-green-shipbuilding
+2025-08-21 13:08:28,379 - INFO - Progress: 5/20
+2025-08-21 13:08:28,380 - INFO - Scraping: https://www.dhakatribune.com/magazine/344133/%E2%80%98my-eid-will-begin-when-i-can-hold-my-daughter
+2025-08-21 13:08:29,445 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/magazine/344133/%E2%80%98my-eid-will-begin-when-i-can-hold-my-daughter
+2025-08-21 13:08:30,446 - INFO - Progress: 6/20
+2025-08-21 13:08:30,446 - INFO - Scraping: https://www.dhakatribune.com/archive
+2025-08-21 13:08:31,665 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/archive
+2025-08-21 13:08:32,666 - INFO - Progress: 7/20
+2025-08-21 13:08:32,666 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389529/us-embassy-no-visas-issued-until-all-security
+2025-08-21 13:08:33,837 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389529/us-embassy-no-visas-issued-until-all-security
+2025-08-21 13:08:34,838 - INFO - Progress: 8/20
+2025-08-21 13:08:34,838 - INFO - Progress: 9/20
+2025-08-21 13:08:34,838 - INFO - Scraping: https://www.dhakatribune.com/sport/football/389512/brazilian-goalkeeper-fabio-claims-world-record-for
+2025-08-21 13:08:36,192 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/football/389512/brazilian-goalkeeper-fabio-claims-world-record-for
+2025-08-21 13:08:37,194 - INFO - Progress: 10/20
+2025-08-21 13:08:37,194 - INFO - Scraping: https://www.dhakatribune.com/video
+2025-08-21 13:08:38,310 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/video
+2025-08-21 13:08:39,311 - INFO - Progress: 11/20
+2025-08-21 13:08:39,312 - INFO - Scraping: https://www.dhakatribune.com/video/369306/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE-%E0%A6%AB%E0%A6%96%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%8F-%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95
+2025-08-21 13:08:40,903 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/video/369306/%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE-%E0%A6%AB%E0%A6%96%E0%A6%B0%E0%A7%81%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%8F-%E0%A6%95%E0%A6%A5%E0%A6%BE%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A6%A0%E0%A6%BF%E0%A6%95
+2025-08-21 13:08:41,905 - INFO - Progress: 12/20
+2025-08-21 13:08:41,905 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/389517/dhaka%E2%80%99s-air-quality-continues-to-be-%E2%80%98moderate%E2%80%99
+2025-08-21 13:08:43,261 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/389517/dhaka%E2%80%99s-air-quality-continues-to-be-%E2%80%98moderate%E2%80%99
+2025-08-21 13:08:44,262 - INFO - Progress: 13/20
+2025-08-21 13:08:44,263 - INFO - Scraping: https://www.dhakatribune.com/magazine
+2025-08-21 13:08:45,827 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/magazine
+2025-08-21 13:08:46,828 - INFO - Progress: 14/20
+2025-08-21 13:08:46,829 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/389525/rucsu-election-deferred-nomination-distribution
+2025-08-21 13:08:48,086 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/389525/rucsu-election-deferred-nomination-distribution
+2025-08-21 13:08:49,087 - INFO - Progress: 15/20
+2025-08-21 13:08:49,087 - INFO - Progress: 16/20
+2025-08-21 13:08:49,088 - INFO - Scraping: https://www.dhakatribune.com/cdn-cgi/l/email-protection
+2025-08-21 13:08:50,415 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/cdn-cgi/l/email-protection
+2025-08-21 13:08:51,416 - INFO - Progress: 17/20
+2025-08-21 13:08:51,416 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/politics
+2025-08-21 13:08:52,901 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/politics
+2025-08-21 13:08:53,902 - INFO - Progress: 18/20
+2025-08-21 13:08:53,902 - INFO - Scraping: https://www.dhakatribune.com/sport
+2025-08-21 13:08:55,136 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport
+2025-08-21 13:08:56,137 - INFO - Progress: 19/20
+2025-08-21 13:08:56,137 - INFO - Scraping: https://www.dhakatribune.com/video/372503/%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE
+2025-08-21 13:08:57,219 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/video/372503/%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%87-%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE
+2025-08-21 13:08:58,221 - INFO - Progress: 20/20
+2025-08-21 13:08:58,221 - INFO - Scraping: https://www.dhakatribune.com/world
+2025-08-21 13:08:59,830 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world
+2025-08-21 13:09:00,831 - INFO - Scraping completed. Stats: {'success': 18, 'failed': 0, 'skipped': 2}
+2025-08-21 13:09:00,832 - INFO - === SCRAPING COMPLETED ===
+2025-08-21 13:09:00,832 - INFO - URLs discovered: 20
+2025-08-21 13:09:00,832 - INFO - Successfully scraped: 18
+2025-08-21 13:09:00,832 - INFO - Failed: 0
+2025-08-21 13:09:00,832 - INFO - Skipped (already scraped): 2
+2025-08-21 13:09:00,832 - INFO - Total URLs in database: 38
+2025-11-14 14:20:03,628 - INFO - Starting web scraper...
+2025-11-14 14:20:03,628 - INFO - Loaded 1 base URLs
+2025-11-14 14:20:03,628 - INFO - Phase 1: Crawling URLs...
+2025-11-14 14:20:03,628 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-11-14 14:20:03,628 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-11-14 14:20:06,475 - INFO - Crawling: https://www.dhakatribune.com/world/north-america
+2025-11-14 14:20:09,046 - INFO - Crawling: https://www.dhakatribune.com/business/396371/imf-warns-bangladesh-for-three-macro-financial
+2025-11-14 14:20:11,503 - INFO - Crawling: https://www.dhakatribune.com/north-america
+2025-11-14 14:20:13,967 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/nation/396372/golden-harvests-rising-straw-prices-bring-smiles
+2025-11-14 14:20:16,244 - INFO - Crawling: https://www.dhakatribune.com/seminars-and-interviews
+2025-11-14 14:20:19,183 - INFO - Crawling: https://www.dhakatribune.com/business/396316/shwapno-launches-%E2%80%98everyday-lakhpoti%E2%80%99-campaign
+2025-11-14 14:20:21,648 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education
+2025-11-14 14:20:24,110 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/foreign-affairs
+2025-11-14 14:20:26,400 - INFO - Crawling: https://www.dhakatribune.com/seminars-and-interviews/382218/115-years-in-bangladesh-bat%E2%80%99s-journey-of-growth
+2025-11-14 14:20:28,657 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education/396040/ducsu-hall-union-leaders-demand-mandatory
+2025-11-14 14:20:30,926 - INFO - Crawling: https://www.dhakatribune.com/seminars-and-interviews/382330/budget-dialogue-highlights-deep-gaps-in-gender
+2025-11-14 14:20:33,315 - INFO - Crawling: https://www.dhakatribune.com/author/a-64c8093978af5
+2025-11-14 14:20:36,090 - INFO - Crawling: https://www.dhakatribune.com/archive
+2025-11-14 14:20:38,531 - INFO - Crawling: https://www.dhakatribune.com/business/396044/banglalink-brings-more-control-to-customers
+2025-11-14 14:20:41,014 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/power-energy
+2025-11-14 14:20:43,453 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education/395066/ulab-hosted-it%E2%80%99s-8-th-convocation-ceremony
+2025-11-14 14:20:46,288 - INFO - Crawling: https://www.dhakatribune.com/world/north-america/395713/ny%E2%80%99s-mamdani-ready-to-discuss-cost-of-living-with
+2025-11-14 14:20:48,778 - INFO - Crawling: https://www.dhakatribune.com/topic/dhaka-university
+2025-11-14 14:20:51,128 - INFO - Crawling: https://www.dhakatribune.com/world/africa
+2025-11-14 14:20:53,620 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-11-14 14:20:53,621 - INFO - Discovered 20 URLs to scrape
+2025-11-14 14:20:53,621 - INFO - Phase 2: Scraping content...
+2025-11-14 14:20:53,621 - INFO - Starting to scrape 20 URLs
+2025-11-14 14:20:53,621 - INFO - Progress: 1/20
+2025-11-14 14:20:53,622 - INFO - Scraping: https://www.dhakatribune.com/world/north-america
+2025-11-14 14:20:54,847 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/north-america
+2025-11-14 14:20:55,847 - INFO - Progress: 2/20
+2025-11-14 14:20:55,848 - INFO - Scraping: https://www.dhakatribune.com/business/396371/imf-warns-bangladesh-for-three-macro-financial
+2025-11-14 14:20:57,201 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/396371/imf-warns-bangladesh-for-three-macro-financial
+2025-11-14 14:20:58,202 - INFO - Progress: 3/20
+2025-11-14 14:20:58,203 - INFO - Scraping: https://www.dhakatribune.com/north-america
+2025-11-14 14:20:59,374 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/north-america
+2025-11-14 14:21:00,375 - INFO - Progress: 4/20
+2025-11-14 14:21:00,376 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/nation/396372/golden-harvests-rising-straw-prices-bring-smiles
+2025-11-14 14:21:01,531 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/nation/396372/golden-harvests-rising-straw-prices-bring-smiles
+2025-11-14 14:21:02,533 - INFO - Progress: 5/20
+2025-11-14 14:21:02,533 - INFO - Scraping: https://www.dhakatribune.com/seminars-and-interviews
+2025-11-14 14:21:03,971 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/seminars-and-interviews
+2025-11-14 14:21:04,972 - INFO - Progress: 6/20
+2025-11-14 14:21:04,973 - INFO - Scraping: https://www.dhakatribune.com/business/396316/shwapno-launches-%E2%80%98everyday-lakhpoti%E2%80%99-campaign
+2025-11-14 14:21:06,419 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/396316/shwapno-launches-%E2%80%98everyday-lakhpoti%E2%80%99-campaign
+2025-11-14 14:21:07,420 - INFO - Progress: 7/20
+2025-11-14 14:21:07,421 - INFO - Progress: 8/20
+2025-11-14 14:21:07,422 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/foreign-affairs
+2025-11-14 14:21:08,603 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/foreign-affairs
+2025-11-14 14:21:09,603 - INFO - Progress: 9/20
+2025-11-14 14:21:09,604 - INFO - Scraping: https://www.dhakatribune.com/seminars-and-interviews/382218/115-years-in-bangladesh-bat%E2%80%99s-journey-of-growth
+2025-11-14 14:21:11,141 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/seminars-and-interviews/382218/115-years-in-bangladesh-bat%E2%80%99s-journey-of-growth
+2025-11-14 14:21:12,141 - INFO - Progress: 10/20
+2025-11-14 14:21:12,142 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/education/396040/ducsu-hall-union-leaders-demand-mandatory
+2025-11-14 14:21:13,396 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/education/396040/ducsu-hall-union-leaders-demand-mandatory
+2025-11-14 14:21:14,397 - INFO - Progress: 11/20
+2025-11-14 14:21:14,397 - INFO - Scraping: https://www.dhakatribune.com/seminars-and-interviews/382330/budget-dialogue-highlights-deep-gaps-in-gender
+2025-11-14 14:21:15,636 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/seminars-and-interviews/382330/budget-dialogue-highlights-deep-gaps-in-gender
+2025-11-14 14:21:16,638 - INFO - Progress: 12/20
+2025-11-14 14:21:16,638 - INFO - Scraping: https://www.dhakatribune.com/author/a-64c8093978af5
+2025-11-14 14:21:18,027 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/author/a-64c8093978af5
+2025-11-14 14:21:19,028 - INFO - Progress: 13/20
+2025-11-14 14:21:19,028 - INFO - Progress: 14/20
+2025-11-14 14:21:19,029 - INFO - Scraping: https://www.dhakatribune.com/business/396044/banglalink-brings-more-control-to-customers
+2025-11-14 14:21:20,679 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/business/396044/banglalink-brings-more-control-to-customers
+2025-11-14 14:21:21,680 - INFO - Progress: 15/20
+2025-11-14 14:21:21,681 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/power-energy
+2025-11-14 14:21:22,858 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/power-energy
+2025-11-14 14:21:23,858 - INFO - Progress: 16/20
+2025-11-14 14:21:23,859 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/education/395066/ulab-hosted-it%E2%80%99s-8-th-convocation-ceremony
+2025-11-14 14:21:25,055 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/education/395066/ulab-hosted-it%E2%80%99s-8-th-convocation-ceremony
+2025-11-14 14:21:26,055 - INFO - Progress: 17/20
+2025-11-14 14:21:26,056 - INFO - Scraping: https://www.dhakatribune.com/world/north-america/395713/ny%E2%80%99s-mamdani-ready-to-discuss-cost-of-living-with
+2025-11-14 14:21:27,454 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/north-america/395713/ny%E2%80%99s-mamdani-ready-to-discuss-cost-of-living-with
+2025-11-14 14:21:28,455 - INFO - Progress: 18/20
+2025-11-14 14:21:28,456 - INFO - Scraping: https://www.dhakatribune.com/topic/dhaka-university
+2025-11-14 14:21:29,727 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/dhaka-university
+2025-11-14 14:21:30,728 - INFO - Progress: 19/20
+2025-11-14 14:21:30,729 - INFO - Scraping: https://www.dhakatribune.com/world/africa
+2025-11-14 14:21:31,956 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/africa
+2025-11-14 14:21:32,957 - INFO - Progress: 20/20
+2025-11-14 14:21:32,960 - INFO - Scraping completed. Stats: {'success': 17, 'failed': 0, 'skipped': 3}
+2025-11-14 14:21:32,963 - INFO - === SCRAPING COMPLETED ===
+2025-11-14 14:21:32,964 - INFO - URLs discovered: 20
+2025-11-14 14:21:32,965 - INFO - Successfully scraped: 17
+2025-11-14 14:21:32,965 - INFO - Failed: 0
+2025-11-14 14:21:32,966 - INFO - Skipped (already scraped): 3
+2025-11-14 14:21:32,966 - INFO - Total URLs in database: 55
+2025-11-14 18:44:51,037 - INFO - Starting web scraper...
+2025-11-14 18:44:51,038 - INFO - Loaded 1 base URLs
+2025-11-14 18:44:51,038 - INFO - Phase 1: Crawling URLs...
+2025-11-14 18:44:51,038 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-11-14 18:44:51,038 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-11-14 18:44:53,378 - INFO - Crawling: https://www.dhakatribune.com/bangladesh
+2025-11-14 18:44:55,686 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/396396/salahuddin-women-are-being-abused-at-the-hands
+2025-11-14 18:44:57,907 - INFO - Crawling: https://www.dhakatribune.com/brief
+2025-11-14 18:45:01,470 - INFO - Crawling: https://www.dhakatribune.com/sport
+2025-11-14 18:45:03,703 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/396401/du-chemistry-professor-arrested-over-sexual
+2025-11-14 18:45:05,976 - INFO - Crawling: https://www.dhakatribune.com/world/north-america
+2025-11-14 18:45:08,293 - INFO - Crawling: https://www.dhakatribune.com/brief/morning-brief/336968/morning-brief
+2025-11-14 18:45:10,572 - INFO - Crawling: https://www.dhakatribune.com/video
+2025-11-14 18:45:13,281 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics
+2025-11-14 18:45:15,497 - INFO - Crawling: https://www.dhakatribune.com/around-the-web
+2025-11-14 18:45:17,915 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics/396183/salahuddin-tarique-rahman-likely-to-return-home
+2025-11-14 18:45:20,200 - INFO - Crawling: https://www.dhakatribune.com/world/north-america/395614/at-least-7-dead-after-cargo-plane-crashes-near-us
+2025-11-14 18:45:22,497 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/396389/driver-badly-burnt-as-school-bus-torched-in
+2025-11-14 18:45:24,787 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/education
+2025-11-14 18:45:27,094 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/laws-rights
+2025-11-14 18:45:29,412 - INFO - Crawling: https://www.dhakatribune.com/topic/salahuddin-ahmed
+2025-11-14 18:45:31,723 - INFO - Crawling: https://www.dhakatribune.com/author/unb1
+2025-11-14 18:45:34,452 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics/396052/nasiruddin-patwary-ncp-ready-for-both-%E2%80%98ballot-and
+2025-11-14 18:45:36,742 - INFO - Crawling: https://www.dhakatribune.com/photo-gallery
+2025-11-14 18:45:39,210 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-11-14 18:45:39,211 - INFO - Discovered 20 URLs to scrape
+2025-11-14 18:45:39,211 - INFO - Phase 2: Scraping content...
+2025-11-14 18:45:39,211 - INFO - Starting to scrape 20 URLs
+2025-11-14 18:45:39,211 - INFO - Progress: 1/20
+2025-11-14 18:45:39,212 - INFO - Scraping: https://www.dhakatribune.com/bangladesh
+2025-11-14 18:45:40,438 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh
+2025-11-14 18:45:41,438 - INFO - Progress: 2/20
+2025-11-14 18:45:41,439 - INFO - Progress: 3/20
+2025-11-14 18:45:41,439 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/396396/salahuddin-women-are-being-abused-at-the-hands
+2025-11-14 18:45:42,680 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/396396/salahuddin-women-are-being-abused-at-the-hands
+2025-11-14 18:45:43,680 - INFO - Progress: 4/20
+2025-11-14 18:45:43,681 - INFO - Scraping: https://www.dhakatribune.com/brief
+2025-11-14 18:45:44,864 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief
+2025-11-14 18:45:45,864 - INFO - Progress: 5/20
+2025-11-14 18:45:45,865 - INFO - Progress: 6/20
+2025-11-14 18:45:45,865 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/396401/du-chemistry-professor-arrested-over-sexual
+2025-11-14 18:45:46,971 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/396401/du-chemistry-professor-arrested-over-sexual
+2025-11-14 18:45:47,972 - INFO - Progress: 7/20
+2025-11-14 18:45:47,973 - INFO - Progress: 8/20
+2025-11-14 18:45:47,973 - INFO - Scraping: https://www.dhakatribune.com/brief/morning-brief/336968/morning-brief
+2025-11-14 18:45:49,075 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief/morning-brief/336968/morning-brief
+2025-11-14 18:45:50,075 - INFO - Progress: 9/20
+2025-11-14 18:45:50,076 - INFO - Progress: 10/20
+2025-11-14 18:45:50,077 - INFO - Progress: 11/20
+2025-11-14 18:45:50,077 - INFO - Scraping: https://www.dhakatribune.com/around-the-web
+2025-11-14 18:45:51,177 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/around-the-web
+2025-11-14 18:45:52,177 - INFO - Progress: 12/20
+2025-11-14 18:45:52,179 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/politics/396183/salahuddin-tarique-rahman-likely-to-return-home
+2025-11-14 18:45:53,363 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/politics/396183/salahuddin-tarique-rahman-likely-to-return-home
+2025-11-14 18:45:54,364 - INFO - Progress: 13/20
+2025-11-14 18:45:54,365 - INFO - Scraping: https://www.dhakatribune.com/world/north-america/395614/at-least-7-dead-after-cargo-plane-crashes-near-us
+2025-11-14 18:45:55,465 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/world/north-america/395614/at-least-7-dead-after-cargo-plane-crashes-near-us
+2025-11-14 18:45:56,465 - INFO - Progress: 14/20
+2025-11-14 18:45:56,466 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/396389/driver-badly-burnt-as-school-bus-torched-in
+2025-11-14 18:45:57,562 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/396389/driver-badly-burnt-as-school-bus-torched-in
+2025-11-14 18:45:58,562 - INFO - Progress: 15/20
+2025-11-14 18:45:58,563 - INFO - Progress: 16/20
+2025-11-14 18:45:58,563 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/laws-rights
+2025-11-14 18:45:59,660 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/laws-rights
+2025-11-14 18:46:00,660 - INFO - Progress: 17/20
+2025-11-14 18:46:00,661 - INFO - Scraping: https://www.dhakatribune.com/topic/salahuddin-ahmed
+2025-11-14 18:46:01,756 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/topic/salahuddin-ahmed
+2025-11-14 18:46:02,757 - INFO - Progress: 18/20
+2025-11-14 18:46:02,758 - INFO - Scraping: https://www.dhakatribune.com/author/unb1
+2025-11-14 18:46:03,989 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/author/unb1
+2025-11-14 18:46:04,989 - INFO - Progress: 19/20
+2025-11-14 18:46:04,990 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/politics/396052/nasiruddin-patwary-ncp-ready-for-both-%E2%80%98ballot-and
+2025-11-14 18:46:06,173 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/politics/396052/nasiruddin-patwary-ncp-ready-for-both-%E2%80%98ballot-and
+2025-11-14 18:46:07,173 - INFO - Progress: 20/20
+2025-11-14 18:46:07,174 - INFO - Scraping: https://www.dhakatribune.com/photo-gallery
+2025-11-14 18:46:08,357 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/photo-gallery
+2025-11-14 18:46:09,358 - INFO - Scraping completed. Stats: {'success': 14, 'failed': 0, 'skipped': 6}
+2025-11-14 18:46:09,359 - INFO - === SCRAPING COMPLETED ===
+2025-11-14 18:46:09,359 - INFO - URLs discovered: 20
+2025-11-14 18:46:09,359 - INFO - Successfully scraped: 14
+2025-11-14 18:46:09,359 - INFO - Failed: 0
+2025-11-14 18:46:09,359 - INFO - Skipped (already scraped): 6
+2025-11-14 18:46:09,359 - INFO - Total URLs in database: 69
+2025-11-17 10:48:33,124 - INFO - Starting web scraper...
+2025-11-17 10:48:33,124 - INFO - Loaded 1 base URLs
+2025-11-17 10:48:33,124 - INFO - Phase 1: Crawling URLs...
+2025-11-17 10:48:33,124 - INFO - Starting crawl of domain: www.dsebd.org
+2025-11-17 10:48:33,124 - INFO - Crawling: https://www.dsebd.org
+2025-11-17 10:48:35,846 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=ACMEPL
+2025-11-17 10:48:39,115 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=RELIANCE1
+2025-11-17 10:48:41,550 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=MONNOAGML
+2025-11-17 10:48:43,885 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=BATASHOE
+2025-11-17 10:48:46,261 - INFO - Crawling: https://www.dsebd.org/dse_close_price.php
+2025-11-17 10:48:48,904 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=UTTARAFIN
+2025-11-17 10:48:51,230 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=TB10Y0634
+2025-11-17 10:48:53,501 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=TB5Y0128
+2025-11-17 10:48:55,995 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=ICB
+2025-11-17 10:48:58,510 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=OIMEX
+2025-11-17 10:49:02,268 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=IFIC1STMF
+2025-11-17 10:49:07,113 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=COPPERTECH
+2025-11-17 10:49:09,791 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=ENVOYTEX
+2025-11-17 10:49:12,317 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=TB20Y0545
+2025-11-17 10:49:14,640 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=ASIAINS
+2025-11-17 10:49:16,949 - INFO - Crawling: https://www.dsebd.org/news_archive_7days.php
+2025-11-17 10:49:19,460 - INFO - Crawling: https://www.dsebd.org/termsacond.htm
+2025-11-17 10:49:21,663 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=TB20Y0930
+2025-11-17 10:49:24,052 - INFO - Crawling: https://www.dsebd.org/displayCompany.php?name=RSRMSTEEL
+2025-11-17 10:49:28,264 - INFO - Crawling completed. Discovered 20 URLs for www.dsebd.org
+2025-11-17 10:49:28,264 - INFO - Discovered 20 URLs to scrape
+2025-11-17 10:49:28,264 - INFO - Phase 2: Scraping content...
+2025-11-17 10:49:28,264 - INFO - Starting to scrape 20 URLs
+2025-11-17 10:49:28,264 - INFO - Progress: 1/20
+2025-11-17 10:49:28,265 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=ACMEPL
+2025-11-17 10:49:30,424 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=ACMEPL
+2025-11-17 10:49:31,424 - INFO - Progress: 2/20
+2025-11-17 10:49:31,425 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=RELIANCE1
+2025-11-17 10:49:33,462 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=RELIANCE1
+2025-11-17 10:49:34,463 - INFO - Progress: 3/20
+2025-11-17 10:49:34,464 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=MONNOAGML
+2025-11-17 10:49:35,984 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=MONNOAGML
+2025-11-17 10:49:36,985 - INFO - Progress: 4/20
+2025-11-17 10:49:36,986 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=BATASHOE
+2025-11-17 10:49:38,452 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=BATASHOE
+2025-11-17 10:49:39,453 - INFO - Progress: 5/20
+2025-11-17 10:49:39,453 - INFO - Scraping: https://www.dsebd.org/dse_close_price.php
+2025-11-17 10:49:41,357 - INFO - Successfully scraped and stored: https://www.dsebd.org/dse_close_price.php
+2025-11-17 10:49:42,358 - INFO - Progress: 6/20
+2025-11-17 10:49:42,359 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=UTTARAFIN
+2025-11-17 10:49:43,646 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=UTTARAFIN
+2025-11-17 10:49:44,647 - INFO - Progress: 7/20
+2025-11-17 10:49:44,648 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=TB10Y0634
+2025-11-17 10:49:46,257 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=TB10Y0634
+2025-11-17 10:49:47,258 - INFO - Progress: 8/20
+2025-11-17 10:49:47,258 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=TB5Y0128
+2025-11-17 10:49:48,832 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=TB5Y0128
+2025-11-17 10:49:49,833 - INFO - Progress: 9/20
+2025-11-17 10:49:49,834 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=ICB
+2025-11-17 10:49:51,916 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=ICB
+2025-11-17 10:49:52,917 - INFO - Progress: 10/20
+2025-11-17 10:49:52,917 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=OIMEX
+2025-11-17 10:49:55,793 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=OIMEX
+2025-11-17 10:49:56,794 - INFO - Progress: 11/20
+2025-11-17 10:49:56,795 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=IFIC1STMF
+2025-11-17 10:50:01,094 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=IFIC1STMF
+2025-11-17 10:50:02,095 - INFO - Progress: 12/20
+2025-11-17 10:50:02,096 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=COPPERTECH
+2025-11-17 10:50:03,843 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=COPPERTECH
+2025-11-17 10:50:04,843 - INFO - Progress: 13/20
+2025-11-17 10:50:04,844 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=ENVOYTEX
+2025-11-17 10:50:08,839 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=ENVOYTEX
+2025-11-17 10:50:09,839 - INFO - Progress: 14/20
+2025-11-17 10:50:09,840 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=TB20Y0545
+2025-11-17 10:50:11,437 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=TB20Y0545
+2025-11-17 10:50:12,438 - INFO - Progress: 15/20
+2025-11-17 10:50:12,438 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=ASIAINS
+2025-11-17 10:50:14,043 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=ASIAINS
+2025-11-17 10:50:15,045 - INFO - Progress: 16/20
+2025-11-17 10:50:15,045 - INFO - Scraping: https://www.dsebd.org/news_archive_7days.php
+2025-11-17 10:50:16,481 - INFO - Successfully scraped and stored: https://www.dsebd.org/news_archive_7days.php
+2025-11-17 10:50:17,483 - INFO - Progress: 17/20
+2025-11-17 10:50:17,483 - INFO - Scraping: https://www.dsebd.org/termsacond.htm
+2025-11-17 10:50:18,543 - INFO - Successfully scraped and stored: https://www.dsebd.org/termsacond.htm
+2025-11-17 10:50:19,544 - INFO - Progress: 18/20
+2025-11-17 10:50:19,545 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=TB20Y0930
+2025-11-17 10:50:21,095 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=TB20Y0930
+2025-11-17 10:50:22,097 - INFO - Progress: 19/20
+2025-11-17 10:50:22,097 - INFO - Scraping: https://www.dsebd.org/displayCompany.php?name=RSRMSTEEL
+2025-11-17 10:50:24,182 - INFO - Successfully scraped and stored: https://www.dsebd.org/displayCompany.php?name=RSRMSTEEL
+2025-11-17 10:50:25,183 - INFO - Progress: 20/20
+2025-11-17 10:50:25,184 - INFO - Scraping: https://www.dsebd.org
+2025-11-17 10:50:26,486 - INFO - Successfully scraped and stored: https://www.dsebd.org
+2025-11-17 10:50:27,488 - INFO - Scraping completed. Stats: {'success': 20, 'failed': 0, 'skipped': 0}
+2025-11-17 10:50:27,489 - INFO - === SCRAPING COMPLETED ===
+2025-11-17 10:50:27,489 - INFO - URLs discovered: 20
+2025-11-17 10:50:27,489 - INFO - Successfully scraped: 20
+2025-11-17 10:50:27,489 - INFO - Failed: 0
+2025-11-17 10:50:27,489 - INFO - Skipped (already scraped): 0
+2025-11-17 10:50:27,489 - INFO - Total URLs in database: 89
+2025-11-21 16:18:57,817 - INFO - Starting web scraper...
+2025-11-21 16:18:57,817 - INFO - Loaded 1 base URLs
+2025-11-21 16:18:57,818 - INFO - Phase 1: Crawling URLs...
+2025-11-21 16:18:57,818 - INFO - Starting crawl of domain: www.dhakatribune.com
+2025-11-21 16:18:57,818 - INFO - Crawling: https://www.dhakatribune.com/latest-news
+2025-11-21 16:19:00,296 - INFO - Crawling: https://www.dhakatribune.com/brief
+2025-11-21 16:19:03,617 - INFO - Crawling: https://www.dhakatribune.com/opinion/op-ed/396945/from-alleys-to-futures-where-play-becomes
+2025-11-21 16:19:05,973 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/396952/earthquake-casualties-reported-fires-and
+2025-11-21 16:19:08,293 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/dhaka/396956/panic-sparked-by-earthquake-injures-several-du
+2025-11-21 16:19:10,592 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/396959/bangladeshi-umpire-sharfuddoula-officiating-in-the
+2025-11-21 16:19:12,994 - INFO - Crawling: https://www.dhakatribune.com/brief/evening-brief/337017/evening-brief
+2025-11-21 16:19:15,343 - INFO - Crawling: https://www.dhakatribune.com/sport/other-sports
+2025-11-21 16:19:17,538 - INFO - Crawling: https://www.dhakatribune.com/sport/other-sports/396695/bangladesh-make-winning-start-in-women%E2%80%99s-kabaddi
+2025-11-21 16:19:19,894 - INFO - Crawling: https://www.dhakatribune.com/author/bss1
+2025-11-21 16:19:22,376 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/dhaka/396953/six-storey-building-collapses-in-armanitola-after
+2025-11-21 16:19:24,695 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs
+2025-11-21 16:19:27,048 - INFO - Crawling: https://www.dhakatribune.com/sport/other-sports/395794/asian-archery-championships-gets-underway-in-dhaka
+2025-11-21 16:19:29,513 - INFO - Crawling: https://www.dhakatribune.com/brief/337419/morning-brief
+2025-11-21 16:19:31,930 - INFO - Crawling: https://www.dhakatribune.com/sport/cricket/396500/india-close-in-on-win-over-south-africa-after
+2025-11-21 16:19:34,312 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/election/396568/sanaullah-anyone-attempting-to-use-muscle-power
+2025-11-21 16:19:36,660 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/politics/396551/tarique-rahman-bhashani-continues-to-inspire-in
+2025-11-21 16:19:39,012 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/government-affairs/337378/responsibilities-assigned-to-pm%E2%80%99s-advisors
+2025-11-21 16:19:41,360 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/396615/victim-families-want-hasina-to-be-brought-back-to
+2025-11-21 16:19:43,750 - INFO - Crawling: https://www.dhakatribune.com/bangladesh/election/396781/ca-seeks-support-from-armed-forces-to-hold
+2025-11-21 16:19:46,131 - INFO - Crawling completed. Discovered 20 URLs for www.dhakatribune.com
+2025-11-21 16:19:46,132 - INFO - Discovered 20 URLs to scrape
+2025-11-21 16:19:46,132 - INFO - Phase 2: Scraping content...
+2025-11-21 16:19:46,132 - INFO - Starting to scrape 20 URLs
+2025-11-21 16:19:46,132 - INFO - Progress: 1/20
+2025-11-21 16:19:46,134 - INFO - Scraping: https://www.dhakatribune.com/brief
+2025-11-21 16:19:47,669 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief
+2025-11-21 16:19:48,669 - INFO - Progress: 2/20
+2025-11-21 16:19:48,670 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/396952/earthquake-casualties-reported-fires-and
+2025-11-21 16:19:49,990 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/396952/earthquake-casualties-reported-fires-and
+2025-11-21 16:19:50,991 - INFO - Progress: 3/20
+2025-11-21 16:19:50,992 - INFO - Scraping: https://www.dhakatribune.com/opinion/op-ed/396945/from-alleys-to-futures-where-play-becomes
+2025-11-21 16:19:52,343 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/opinion/op-ed/396945/from-alleys-to-futures-where-play-becomes
+2025-11-21 16:19:53,344 - INFO - Progress: 4/20
+2025-11-21 16:19:53,345 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/dhaka/396956/panic-sparked-by-earthquake-injures-several-du
+2025-11-21 16:19:54,704 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/dhaka/396956/panic-sparked-by-earthquake-injures-several-du
+2025-11-21 16:19:55,705 - INFO - Progress: 5/20
+2025-11-21 16:19:55,705 - INFO - Scraping: https://www.dhakatribune.com/sport/cricket/396959/bangladeshi-umpire-sharfuddoula-officiating-in-the
+2025-11-21 16:19:56,862 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/cricket/396959/bangladeshi-umpire-sharfuddoula-officiating-in-the
+2025-11-21 16:19:57,863 - INFO - Progress: 6/20
+2025-11-21 16:19:57,864 - INFO - Scraping: https://www.dhakatribune.com/brief/evening-brief/337017/evening-brief
+2025-11-21 16:19:59,014 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief/evening-brief/337017/evening-brief
+2025-11-21 16:20:00,015 - INFO - Progress: 7/20
+2025-11-21 16:20:00,015 - INFO - Scraping: https://www.dhakatribune.com/latest-news
+2025-11-21 16:20:01,446 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/latest-news
+2025-11-21 16:20:02,447 - INFO - Progress: 8/20
+2025-11-21 16:20:02,447 - INFO - Scraping: https://www.dhakatribune.com/sport/other-sports
+2025-11-21 16:20:03,671 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/other-sports
+2025-11-21 16:20:04,671 - INFO - Progress: 9/20
+2025-11-21 16:20:04,672 - INFO - Scraping: https://www.dhakatribune.com/sport/other-sports/396695/bangladesh-make-winning-start-in-women%E2%80%99s-kabaddi
+2025-11-21 16:20:05,843 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/other-sports/396695/bangladesh-make-winning-start-in-women%E2%80%99s-kabaddi
+2025-11-21 16:20:06,844 - INFO - Progress: 10/20
+2025-11-21 16:20:06,844 - INFO - Scraping: https://www.dhakatribune.com/author/bss1
+2025-11-21 16:20:08,189 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/author/bss1
+2025-11-21 16:20:09,190 - INFO - Progress: 11/20
+2025-11-21 16:20:09,191 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/dhaka/396953/six-storey-building-collapses-in-armanitola-after
+2025-11-21 16:20:10,700 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/dhaka/396953/six-storey-building-collapses-in-armanitola-after
+2025-11-21 16:20:11,700 - INFO - Progress: 12/20
+2025-11-21 16:20:11,700 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs
+2025-11-21 16:20:13,025 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs
+2025-11-21 16:20:14,026 - INFO - Progress: 13/20
+2025-11-21 16:20:14,027 - INFO - Scraping: https://www.dhakatribune.com/sport/other-sports/395794/asian-archery-championships-gets-underway-in-dhaka
+2025-11-21 16:20:15,324 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/other-sports/395794/asian-archery-championships-gets-underway-in-dhaka
+2025-11-21 16:20:16,325 - INFO - Progress: 14/20
+2025-11-21 16:20:16,326 - INFO - Scraping: https://www.dhakatribune.com/brief/337419/morning-brief
+2025-11-21 16:20:17,652 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/brief/337419/morning-brief
+2025-11-21 16:20:18,654 - INFO - Progress: 15/20
+2025-11-21 16:20:18,654 - INFO - Scraping: https://www.dhakatribune.com/sport/cricket/396500/india-close-in-on-win-over-south-africa-after
+2025-11-21 16:20:19,974 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/sport/cricket/396500/india-close-in-on-win-over-south-africa-after
+2025-11-21 16:20:20,975 - INFO - Progress: 16/20
+2025-11-21 16:20:20,976 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/election/396568/sanaullah-anyone-attempting-to-use-muscle-power
+2025-11-21 16:20:22,378 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/election/396568/sanaullah-anyone-attempting-to-use-muscle-power
+2025-11-21 16:20:23,379 - INFO - Progress: 17/20
+2025-11-21 16:20:23,379 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/politics/396551/tarique-rahman-bhashani-continues-to-inspire-in
+2025-11-21 16:20:24,695 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/politics/396551/tarique-rahman-bhashani-continues-to-inspire-in
+2025-11-21 16:20:25,696 - INFO - Progress: 18/20
+2025-11-21 16:20:25,697 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/government-affairs/337378/responsibilities-assigned-to-pm%E2%80%99s-advisors
+2025-11-21 16:20:27,007 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/government-affairs/337378/responsibilities-assigned-to-pm%E2%80%99s-advisors
+2025-11-21 16:20:28,008 - INFO - Progress: 19/20
+2025-11-21 16:20:28,009 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/396615/victim-families-want-hasina-to-be-brought-back-to
+2025-11-21 16:20:29,315 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/396615/victim-families-want-hasina-to-be-brought-back-to
+2025-11-21 16:20:30,316 - INFO - Progress: 20/20
+2025-11-21 16:20:30,317 - INFO - Scraping: https://www.dhakatribune.com/bangladesh/election/396781/ca-seeks-support-from-armed-forces-to-hold
+2025-11-21 16:20:31,699 - INFO - Successfully scraped and stored: https://www.dhakatribune.com/bangladesh/election/396781/ca-seeks-support-from-armed-forces-to-hold
+2025-11-21 16:20:32,700 - INFO - Scraping completed. Stats: {'success': 20, 'failed': 0, 'skipped': 0}
+2025-11-21 16:20:32,700 - INFO - === SCRAPING COMPLETED ===
+2025-11-21 16:20:32,701 - INFO - URLs discovered: 20
+2025-11-21 16:20:32,701 - INFO - Successfully scraped: 20
+2025-11-21 16:20:32,701 - INFO - Failed: 0
+2025-11-21 16:20:32,701 - INFO - Skipped (already scraped): 0
+2025-11-21 16:20:32,701 - INFO - Total URLs in database: 20
+2025-11-21 16:27:28,389 - INFO - Starting web scraper...
+2025-11-21 16:27:28,389 - INFO - Loaded 1 base URLs
+2025-11-21 16:27:28,389 - INFO - Phase 1: Crawling URLs...
+2025-11-21 16:27:28,390 - INFO - Starting crawl of domain: www.python.org
+2025-11-21 16:27:28,390 - INFO - Crawling: https://www.python.org
+2025-11-21 16:27:30,837 - INFO - Crawling: https://www.python.org/doc/av
+2025-11-21 16:27:33,066 - INFO - Crawling: https://www.python.org/events/python-events/past/
+2025-11-21 16:27:35,200 - INFO - Crawling: https://www.python.org/success-stories/category/scientific/
+2025-11-21 16:27:37,534 - INFO - Crawling: https://www.python.org/events/python-events/past/?page=2
+2025-11-21 16:27:41,113 - INFO - Crawling: https://www.python.org/events/python-events/2116/
+2025-11-21 16:27:43,576 - INFO - Crawling: https://www.python.org/dev/core-mentorship/
+2025-11-21 16:27:45,698 - INFO - Crawling: https://www.python.org/downloads/android/
+2025-11-21 16:27:47,818 - INFO - Crawling: https://www.python.org/psf/annual-report/2024/
+2025-11-21 16:27:49,956 - INFO - Crawling: https://www.python.org/success-stories/why-python-matters-for-the-vr-community/
+2025-11-21 16:27:52,389 - INFO - Crawling: https://www.python.org/success-stories/abridging-clinical-conversations-using-python/
+2025-11-21 16:27:54,750 - INFO - Crawling: https://www.python.org/events/python-events/
+2025-11-21 16:27:56,864 - INFO - Crawling: https://www.python.org/community/forums/
+2025-11-21 16:27:58,977 - INFO - Crawling: https://www.python.org/events/python-events/1896/
+2025-11-21 16:28:01,433 - INFO - Crawling: https://www.python.org/events/python-user-group/
+2025-11-21 16:28:03,562 - INFO - Crawling: https://www.python.org/events/python-events/2117/
+2025-11-21 16:28:05,908 - INFO - Crawling: https://www.python.org/events/python-events/locations/1502/
+2025-11-21 16:28:09,491 - INFO - Crawling: https://www.python.org/success-stories/category/software-development/
+2025-11-21 16:28:11,608 - INFO - Crawling: https://www.python.org/success-stories/category/engineering/
+2025-11-21 16:28:13,968 - INFO - Crawling: https://www.python.org/psf/about/
+2025-11-21 16:28:16,335 - INFO - Crawling completed. Discovered 20 URLs for www.python.org
+2025-11-21 16:28:16,335 - INFO - Discovered 20 URLs to scrape
+2025-11-21 16:28:16,335 - INFO - Phase 2: Scraping content...
+2025-11-21 16:28:16,335 - INFO - Starting to scrape 20 URLs
+2025-11-21 16:28:16,335 - INFO - Progress: 1/20
+2025-11-21 16:28:16,336 - INFO - Scraping: https://www.python.org/doc/av
+2025-11-21 16:28:17,861 - INFO - Successfully scraped and stored: https://www.python.org/doc/av
+2025-11-21 16:28:18,862 - INFO - Progress: 2/20
+2025-11-21 16:28:18,863 - INFO - Scraping: https://www.python.org/events/python-events/past/
+2025-11-21 16:28:20,014 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/past/
+2025-11-21 16:28:21,015 - INFO - Progress: 3/20
+2025-11-21 16:28:21,015 - INFO - Scraping: https://www.python.org/success-stories/category/scientific/
+2025-11-21 16:28:22,128 - INFO - Successfully scraped and stored: https://www.python.org/success-stories/category/scientific/
+2025-11-21 16:28:23,129 - INFO - Progress: 4/20
+2025-11-21 16:28:23,130 - INFO - Scraping: https://www.python.org/events/python-events/past/?page=2
+2025-11-21 16:28:24,295 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/past/?page=2
+2025-11-21 16:28:25,297 - INFO - Progress: 5/20
+2025-11-21 16:28:25,297 - INFO - Scraping: https://www.python.org/events/python-events/locations/1502/
+2025-11-21 16:28:26,437 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/locations/1502/
+2025-11-21 16:28:27,439 - INFO - Progress: 6/20
+2025-11-21 16:28:27,439 - INFO - Scraping: https://www.python.org/events/python-events/1896/
+2025-11-21 16:28:28,586 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/1896/
+2025-11-21 16:28:29,587 - INFO - Progress: 7/20
+2025-11-21 16:28:29,587 - INFO - Scraping: https://www.python.org/success-stories/category/software-development/
+2025-11-21 16:28:30,711 - INFO - Successfully scraped and stored: https://www.python.org/success-stories/category/software-development/
+2025-11-21 16:28:31,712 - INFO - Progress: 8/20
+2025-11-21 16:28:31,714 - INFO - Scraping: https://www.python.org/events/python-events/2116/
+2025-11-21 16:28:32,835 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/2116/
+2025-11-21 16:28:33,836 - INFO - Progress: 9/20
+2025-11-21 16:28:33,837 - INFO - Scraping: https://www.python.org/success-stories/category/engineering/
+2025-11-21 16:28:34,975 - INFO - Successfully scraped and stored: https://www.python.org/success-stories/category/engineering/
+2025-11-21 16:28:35,976 - INFO - Progress: 10/20
+2025-11-21 16:28:35,977 - INFO - Scraping: https://www.python.org/dev/core-mentorship/
+2025-11-21 16:28:37,113 - INFO - Successfully scraped and stored: https://www.python.org/dev/core-mentorship/
+2025-11-21 16:28:38,114 - INFO - Progress: 11/20
+2025-11-21 16:28:38,115 - INFO - Scraping: https://www.python.org
+2025-11-21 16:28:39,360 - INFO - Successfully scraped and stored: https://www.python.org
+2025-11-21 16:28:40,361 - INFO - Progress: 12/20
+2025-11-21 16:28:40,361 - INFO - Scraping: https://www.python.org/downloads/android/
+2025-11-21 16:28:41,498 - INFO - Successfully scraped and stored: https://www.python.org/downloads/android/
+2025-11-21 16:28:42,499 - INFO - Progress: 13/20
+2025-11-21 16:28:42,500 - INFO - Scraping: https://www.python.org/psf/about/
+2025-11-21 16:28:43,620 - INFO - Successfully scraped and stored: https://www.python.org/psf/about/
+2025-11-21 16:28:44,621 - INFO - Progress: 14/20
+2025-11-21 16:28:44,622 - INFO - Scraping: https://www.python.org/psf/annual-report/2024/
+2025-11-21 16:28:45,729 - INFO - Successfully scraped and stored: https://www.python.org/psf/annual-report/2024/
+2025-11-21 16:28:46,730 - INFO - Progress: 15/20
+2025-11-21 16:28:46,730 - INFO - Scraping: https://www.python.org/success-stories/why-python-matters-for-the-vr-community/
+2025-11-21 16:28:47,859 - INFO - Successfully scraped and stored: https://www.python.org/success-stories/why-python-matters-for-the-vr-community/
+2025-11-21 16:28:48,860 - INFO - Progress: 16/20
+2025-11-21 16:28:48,861 - INFO - Scraping: https://www.python.org/success-stories/abridging-clinical-conversations-using-python/
+2025-11-21 16:28:50,049 - INFO - Successfully scraped and stored: https://www.python.org/success-stories/abridging-clinical-conversations-using-python/
+2025-11-21 16:28:51,050 - INFO - Progress: 17/20
+2025-11-21 16:28:51,051 - INFO - Scraping: https://www.python.org/events/python-events/
+2025-11-21 16:28:52,179 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/
+2025-11-21 16:28:53,179 - INFO - Progress: 18/20
+2025-11-21 16:28:53,180 - INFO - Scraping: https://www.python.org/community/forums/
+2025-11-21 16:28:54,385 - INFO - Successfully scraped and stored: https://www.python.org/community/forums/
+2025-11-21 16:28:55,386 - INFO - Progress: 19/20
+2025-11-21 16:28:55,387 - INFO - Scraping: https://www.python.org/events/python-events/2117/
+2025-11-21 16:28:56,511 - INFO - Successfully scraped and stored: https://www.python.org/events/python-events/2117/
+2025-11-21 16:28:57,512 - INFO - Progress: 20/20
+2025-11-21 16:28:57,513 - INFO - Scraping: https://www.python.org/events/python-user-group/
+2025-11-21 16:28:58,644 - INFO - Successfully scraped and stored: https://www.python.org/events/python-user-group/
+2025-11-21 16:28:59,646 - INFO - Scraping completed. Stats: {'success': 20, 'failed': 0, 'skipped': 0}
+2025-11-21 16:28:59,646 - INFO - === SCRAPING COMPLETED ===
+2025-11-21 16:28:59,646 - INFO - URLs discovered: 20
+2025-11-21 16:28:59,646 - INFO - Successfully scraped: 20
+2025-11-21 16:28:59,646 - INFO - Failed: 0
+2025-11-21 16:28:59,647 - INFO - Skipped (already scraped): 0
+2025-11-21 16:28:59,647 - INFO - Total URLs in database: 40
+2025-11-21 17:34:20,390 - INFO - Starting web scraper...
+2025-11-21 17:34:20,390 - INFO - Loaded 1 base URLs
+2025-11-21 17:34:20,390 - INFO - Phase 1: Crawling URLs...
+2025-11-21 17:34:20,390 - INFO - Starting crawl of domain: www.amarstock.com
+2025-11-21 17:34:20,390 - INFO - Crawling: https://www.amarstock.com/stock/AAMRANET#tab4
+2025-11-21 17:34:22,751 - INFO - Crawling: https://www.amarstock.com/Partnership
+2025-11-21 17:34:24,848 - INFO - Crawling: https://www.amarstock.com/clear-cache
+2025-11-21 17:34:26,992 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-K
+2025-11-21 17:34:29,084 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-P
+2025-11-21 17:34:31,198 - INFO - Crawling: https://www.amarstock.com/interactive-chart
+2025-11-21 17:34:33,968 - INFO - Crawling: https://www.amarstock.com/ipo/upcoming
+2025-11-21 17:34:36,228 - INFO - Crawling: https://www.amarstock.com/stock/PADMALIFE
+2025-11-21 17:34:38,465 - INFO - Crawling: https://www.amarstock.com/stock/PRIME1ICBA
+2025-11-21 17:34:42,075 - INFO - Crawling: https://www.amarstock.com/privacy-policy
+2025-11-21 17:34:44,254 - INFO - Crawling: https://www.amarstock.com/stock/PHOENIXFIN
+2025-11-21 17:34:46,352 - INFO - Crawling: https://www.amarstock.com/stock-alert/PHOENIXFIN
+2025-11-21 17:34:48,550 - INFO - Crawling: https://www.amarstock.com/vpa-watch-list
+2025-11-21 17:34:50,772 - INFO - Crawling: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 17:34:51,862 - ERROR - Failed to fetch https://www.amarstock.com/pie-chart-comparison: 500 Server Error: Internal Server Error for url: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 17:34:51,862 - ERROR - Failed to crawl https://www.amarstock.com/pie-chart-comparison: 500 Server Error: Internal Server Error for url: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 17:34:51,862 - INFO - Crawling: https://www.amarstock.com/portfolio
+2025-11-21 17:34:54,031 - INFO - Crawling: https://www.amarstock.com/payment/returns-and-refunds-policy
+2025-11-21 17:34:57,968 - INFO - Starting web scraper...
+2025-11-21 17:34:57,969 - INFO - Loaded 1 base URLs
+2025-11-21 17:34:57,969 - INFO - Phase 1: Crawling URLs...
+2025-11-21 17:34:57,969 - INFO - Starting crawl of domain: www.amarstock.com
+2025-11-21 17:34:57,969 - INFO - Crawling: https://www.amarstock.com/stock/AAMRANET
+2025-11-21 17:35:00,403 - INFO - Crawling: https://www.amarstock.com/csv-data-download
+2025-11-21 17:35:02,594 - INFO - Crawling: https://www.amarstock.com/ipo/upcoming
+2025-11-21 17:35:04,704 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-K
+2025-11-21 17:35:06,829 - INFO - Crawling: https://www.amarstock.com/trend-analysis
+2025-11-21 17:35:09,840 - INFO - Crawling: https://www.amarstock.com/ipo/open
+2025-11-21 17:35:12,081 - INFO - Crawling: https://www.amarstock.com/elliott-wave-principle
+2025-11-21 17:35:14,491 - INFO - Crawling: https://www.amarstock.com/compare-pe-ratio
+2025-11-21 17:35:16,758 - INFO - Crawling: https://www.amarstock.com/volume-price-analysis/AAMRANET
+2025-11-21 17:35:19,744 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-O
+2025-11-21 17:35:21,839 - INFO - Crawling: https://www.amarstock.com/volume-price-analysis
+2025-11-21 17:35:23,969 - INFO - Crawling: https://www.amarstock.com/vpa-archive/AAMRANET
+2025-11-21 17:35:26,966 - INFO - Crawling: https://www.amarstock.com/minute-market-map
+2025-11-21 17:35:29,191 - INFO - Crawling: https://www.amarstock.com/dse-index-analysis
+2025-11-21 17:35:32,261 - INFO - Crawling: https://www.amarstock.com/privacy-policy
+2025-11-21 17:35:34,366 - INFO - Crawling: https://www.amarstock.com/dse-news
+2025-11-21 17:35:36,479 - INFO - Crawling: https://www.amarstock.com/stock/OAL
+2025-11-21 17:35:38,578 - INFO - Crawling: https://www.amarstock.com/sector-indicator-value
+2025-11-21 17:35:41,596 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-P
+2025-11-21 17:35:43,823 - INFO - Crawling: https://www.amarstock.com/mtf-interactive-charts
+2025-11-21 17:35:46,116 - INFO - Crawling completed. Discovered 20 URLs for www.amarstock.com
+2025-11-21 17:35:46,116 - INFO - Discovered 20 URLs to scrape
+2025-11-21 17:35:46,116 - INFO - Phase 2: Scraping content...
+2025-11-21 17:35:46,116 - INFO - Starting to scrape 20 URLs
+2025-11-21 17:35:46,116 - INFO - Progress: 1/20
+2025-11-21 17:35:46,139 - INFO - Scraping: https://www.amarstock.com/minute-market-map
+2025-11-21 17:35:47,503 - INFO - Successfully scraped and stored: https://www.amarstock.com/minute-market-map
+2025-11-21 17:35:48,504 - INFO - Progress: 2/20
+2025-11-21 17:35:48,504 - INFO - Scraping: https://www.amarstock.com/dse-index-analysis
+2025-11-21 17:35:49,618 - INFO - Successfully scraped and stored: https://www.amarstock.com/dse-index-analysis
+2025-11-21 17:35:50,619 - INFO - Progress: 3/20
+2025-11-21 17:35:50,620 - INFO - Scraping: https://www.amarstock.com/privacy-policy
+2025-11-21 17:35:51,725 - INFO - Successfully scraped and stored: https://www.amarstock.com/privacy-policy
+2025-11-21 17:35:52,726 - INFO - Progress: 4/20
+2025-11-21 17:35:52,727 - INFO - Scraping: https://www.amarstock.com/dse-news
+2025-11-21 17:35:54,068 - INFO - Successfully scraped and stored: https://www.amarstock.com/dse-news
+2025-11-21 17:35:55,069 - INFO - Progress: 5/20
+2025-11-21 17:35:55,070 - INFO - Scraping: https://www.amarstock.com/csv-data-download
+2025-11-21 17:35:56,160 - INFO - Successfully scraped and stored: https://www.amarstock.com/csv-data-download
+2025-11-21 17:35:57,161 - INFO - Progress: 6/20
+2025-11-21 17:35:57,162 - INFO - Scraping: https://www.amarstock.com/ipo/upcoming
+2025-11-21 17:35:58,516 - INFO - Successfully scraped and stored: https://www.amarstock.com/ipo/upcoming
+2025-11-21 17:35:59,517 - INFO - Progress: 7/20
+2025-11-21 17:35:59,517 - INFO - Scraping: https://www.amarstock.com/stock/OAL
+2025-11-21 17:36:00,606 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/OAL
+2025-11-21 17:36:01,607 - INFO - Progress: 8/20
+2025-11-21 17:36:01,608 - INFO - Scraping: https://www.amarstock.com/sector-indicator-value
+2025-11-21 17:36:04,647 - INFO - Successfully scraped and stored: https://www.amarstock.com/sector-indicator-value
+2025-11-21 17:36:05,649 - INFO - Progress: 9/20
+2025-11-21 17:36:05,649 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-K
+2025-11-21 17:36:06,721 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-K
+2025-11-21 17:36:07,722 - INFO - Progress: 10/20
+2025-11-21 17:36:07,723 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-P
+2025-11-21 17:36:08,868 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-P
+2025-11-21 17:36:09,869 - INFO - Progress: 11/20
+2025-11-21 17:36:09,870 - INFO - Scraping: https://www.amarstock.com/trend-analysis
+2025-11-21 17:36:11,084 - INFO - Successfully scraped and stored: https://www.amarstock.com/trend-analysis
+2025-11-21 17:36:12,086 - INFO - Progress: 12/20
+2025-11-21 17:36:12,086 - INFO - Scraping: https://www.amarstock.com/mtf-interactive-charts
+2025-11-21 17:36:13,176 - INFO - Successfully scraped and stored: https://www.amarstock.com/mtf-interactive-charts
+2025-11-21 17:36:14,177 - INFO - Progress: 13/20
+2025-11-21 17:36:14,178 - INFO - Scraping: https://www.amarstock.com/stock/AAMRANET
+2025-11-21 17:36:15,400 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/AAMRANET
+2025-11-21 17:36:16,401 - INFO - Progress: 14/20
+2025-11-21 17:36:16,401 - INFO - Scraping: https://www.amarstock.com/ipo/open
+2025-11-21 17:36:17,539 - INFO - Successfully scraped and stored: https://www.amarstock.com/ipo/open
+2025-11-21 17:36:18,540 - INFO - Progress: 15/20
+2025-11-21 17:36:18,541 - INFO - Scraping: https://www.amarstock.com/elliott-wave-principle
+2025-11-21 17:36:19,659 - INFO - Successfully scraped and stored: https://www.amarstock.com/elliott-wave-principle
+2025-11-21 17:36:20,660 - INFO - Progress: 16/20
+2025-11-21 17:36:20,661 - INFO - Scraping: https://www.amarstock.com/compare-pe-ratio
+2025-11-21 17:36:22,277 - INFO - Successfully scraped and stored: https://www.amarstock.com/compare-pe-ratio
+2025-11-21 17:36:23,278 - INFO - Progress: 17/20
+2025-11-21 17:36:23,279 - INFO - Scraping: https://www.amarstock.com/volume-price-analysis/AAMRANET
+2025-11-21 17:36:24,471 - INFO - Successfully scraped and stored: https://www.amarstock.com/volume-price-analysis/AAMRANET
+2025-11-21 17:36:25,472 - INFO - Progress: 18/20
+2025-11-21 17:36:25,473 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-O
+2025-11-21 17:36:26,556 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-O
+2025-11-21 17:36:27,557 - INFO - Progress: 19/20
+2025-11-21 17:36:27,558 - INFO - Scraping: https://www.amarstock.com/volume-price-analysis
+2025-11-21 17:36:28,667 - INFO - Successfully scraped and stored: https://www.amarstock.com/volume-price-analysis
+2025-11-21 17:36:29,668 - INFO - Progress: 20/20
+2025-11-21 17:36:29,669 - INFO - Scraping: https://www.amarstock.com/vpa-archive/AAMRANET
+2025-11-21 17:36:30,777 - INFO - Successfully scraped and stored: https://www.amarstock.com/vpa-archive/AAMRANET
+2025-11-21 17:36:31,778 - INFO - Scraping completed. Stats: {'success': 20, 'failed': 0, 'skipped': 0}
+2025-11-21 17:36:31,779 - INFO - === SCRAPING COMPLETED ===
+2025-11-21 17:36:31,779 - INFO - URLs discovered: 20
+2025-11-21 17:36:31,779 - INFO - Successfully scraped: 20
+2025-11-21 17:36:31,779 - INFO - Failed: 0
+2025-11-21 17:36:31,779 - INFO - Skipped (already scraped): 0
+2025-11-21 17:36:31,779 - INFO - Total URLs in database: 60
+2025-11-21 21:37:40,636 - INFO - Starting web scraper...
+2025-11-21 21:37:40,638 - INFO - Loaded 1 base URLs
+2025-11-21 21:37:40,638 - INFO - Phase 1: Crawling URLs...
+2025-11-21 21:37:40,638 - INFO - Starting crawl of domain: www.amarstock.com
+2025-11-21 21:37:40,638 - INFO - Crawling: https://www.amarstock.com/stock/AAMRANET
+2025-11-21 21:37:43,276 - INFO - Crawling: https://www.amarstock.com/vpa-archive/AAMRANET
+2025-11-21 21:37:45,562 - INFO - Crawling: https://www.amarstock.com/Partnership
+2025-11-21 21:37:47,707 - INFO - Crawling: https://www.amarstock.com/dse-stock-news/AAMRANET
+2025-11-21 21:37:49,962 - INFO - Crawling: https://www.amarstock.com/dse-news-archive
+2025-11-21 21:37:52,218 - INFO - Crawling: https://www.amarstock.com/market-watch
+2025-11-21 21:37:54,646 - INFO - Crawling: https://www.amarstock.com/address
+2025-11-21 21:37:56,907 - INFO - Crawling: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 21:37:58,092 - ERROR - Failed to fetch https://www.amarstock.com/pie-chart-comparison: 500 Server Error: Internal Server Error for url: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 21:37:58,093 - ERROR - Failed to crawl https://www.amarstock.com/pie-chart-comparison: 500 Server Error: Internal Server Error for url: https://www.amarstock.com/pie-chart-comparison
+2025-11-21 21:37:58,093 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-R
+2025-11-21 21:38:00,289 - INFO - Crawling: https://www.amarstock.com/stock-chart
+2025-11-21 21:38:02,423 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-G
+2025-11-21 21:38:04,517 - INFO - Crawling: https://www.amarstock.com/ipo
+2025-11-21 21:38:07,109 - INFO - Crawling: https://www.amarstock.com/mtf-chart-gallery
+2025-11-21 21:38:10,091 - INFO - Crawling: https://www.amarstock.com/market-pe-ratio
+2025-11-21 21:38:12,433 - INFO - Crawling: https://www.amarstock.com/stock/GREENDELMF
+2025-11-21 21:38:14,523 - INFO - Crawling: https://www.amarstock.com/multiple-charts
+2025-11-21 21:38:16,754 - INFO - Crawling: https://www.amarstock.com/stock/RAHIMTEXT
+2025-11-21 21:38:19,023 - INFO - Crawling: https://www.amarstock.com/ipo/upcoming
+2025-11-21 21:38:21,245 - INFO - Crawling: https://www.amarstock.com/stock/GIB
+2025-11-21 21:38:23,533 - INFO - Crawling: https://www.amarstock.com/dse-news
+2025-11-21 21:38:25,669 - INFO - Crawling: https://www.amarstock.com/stock/dictionary/Eq-Y
+2025-11-21 21:38:27,922 - INFO - Crawling completed. Discovered 20 URLs for www.amarstock.com
+2025-11-21 21:38:27,922 - INFO - Discovered 20 URLs to scrape
+2025-11-21 21:38:27,922 - INFO - Phase 2: Scraping content...
+2025-11-21 21:38:27,922 - INFO - Starting to scrape 20 URLs
+2025-11-21 21:38:27,922 - INFO - Progress: 1/20
+2025-11-21 21:38:27,923 - INFO - Progress: 2/20
+2025-11-21 21:38:27,923 - INFO - Progress: 3/20
+2025-11-21 21:38:27,923 - INFO - Scraping: https://www.amarstock.com/Partnership
+2025-11-21 21:38:29,184 - INFO - Successfully scraped and stored: https://www.amarstock.com/Partnership
+2025-11-21 21:38:30,185 - INFO - Progress: 4/20
+2025-11-21 21:38:30,186 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-Y
+2025-11-21 21:38:31,274 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-Y
+2025-11-21 21:38:32,275 - INFO - Progress: 5/20
+2025-11-21 21:38:32,275 - INFO - Scraping: https://www.amarstock.com/dse-stock-news/AAMRANET
+2025-11-21 21:38:33,390 - INFO - Successfully scraped and stored: https://www.amarstock.com/dse-stock-news/AAMRANET
+2025-11-21 21:38:34,391 - INFO - Progress: 6/20
+2025-11-21 21:38:34,391 - INFO - Scraping: https://www.amarstock.com/dse-news-archive
+2025-11-21 21:38:35,494 - INFO - Successfully scraped and stored: https://www.amarstock.com/dse-news-archive
+2025-11-21 21:38:36,495 - INFO - Progress: 7/20
+2025-11-21 21:38:36,496 - INFO - Progress: 8/20
+2025-11-21 21:38:36,497 - INFO - Scraping: https://www.amarstock.com/market-watch
+2025-11-21 21:38:37,824 - INFO - Successfully scraped and stored: https://www.amarstock.com/market-watch
+2025-11-21 21:38:38,825 - INFO - Progress: 9/20
+2025-11-21 21:38:38,825 - INFO - Scraping: https://www.amarstock.com/address
+2025-11-21 21:38:40,018 - INFO - Successfully scraped and stored: https://www.amarstock.com/address
+2025-11-21 21:38:41,020 - INFO - Progress: 10/20
+2025-11-21 21:38:41,020 - INFO - Scraping: https://www.amarstock.com/stock-chart
+2025-11-21 21:38:42,164 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock-chart
+2025-11-21 21:38:43,166 - INFO - Progress: 11/20
+2025-11-21 21:38:43,166 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-R
+2025-11-21 21:38:44,248 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-R
+2025-11-21 21:38:45,250 - INFO - Progress: 12/20
+2025-11-21 21:38:45,250 - INFO - Scraping: https://www.amarstock.com/stock/dictionary/Eq-G
+2025-11-21 21:38:46,337 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/dictionary/Eq-G
+2025-11-21 21:38:47,338 - INFO - Progress: 13/20
+2025-11-21 21:38:47,338 - INFO - Scraping: https://www.amarstock.com/ipo
+2025-11-21 21:38:48,484 - INFO - Successfully scraped and stored: https://www.amarstock.com/ipo
+2025-11-21 21:38:49,486 - INFO - Progress: 14/20
+2025-11-21 21:38:49,486 - INFO - Scraping: https://www.amarstock.com/mtf-chart-gallery
+2025-11-21 21:38:50,730 - INFO - Successfully scraped and stored: https://www.amarstock.com/mtf-chart-gallery
+2025-11-21 21:38:51,731 - INFO - Progress: 15/20
+2025-11-21 21:38:51,731 - INFO - Scraping: https://www.amarstock.com/market-pe-ratio
+2025-11-21 21:38:52,840 - INFO - Successfully scraped and stored: https://www.amarstock.com/market-pe-ratio
+2025-11-21 21:38:53,841 - INFO - Progress: 16/20
+2025-11-21 21:38:53,842 - INFO - Scraping: https://www.amarstock.com/stock/GREENDELMF
+2025-11-21 21:38:54,957 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/GREENDELMF
+2025-11-21 21:38:55,958 - INFO - Progress: 17/20
+2025-11-21 21:38:55,958 - INFO - Scraping: https://www.amarstock.com/multiple-charts
+2025-11-21 21:38:57,053 - INFO - Successfully scraped and stored: https://www.amarstock.com/multiple-charts
+2025-11-21 21:38:58,054 - INFO - Progress: 18/20
+2025-11-21 21:38:58,055 - INFO - Scraping: https://www.amarstock.com/stock/RAHIMTEXT
+2025-11-21 21:38:59,171 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/RAHIMTEXT
+2025-11-21 21:39:00,172 - INFO - Progress: 19/20
+2025-11-21 21:39:00,172 - INFO - Progress: 20/20
+2025-11-21 21:39:00,173 - INFO - Scraping: https://www.amarstock.com/stock/GIB
+2025-11-21 21:39:01,281 - INFO - Successfully scraped and stored: https://www.amarstock.com/stock/GIB
+2025-11-21 21:39:02,282 - INFO - Scraping completed. Stats: {'success': 16, 'failed': 0, 'skipped': 4}
+2025-11-21 21:39:02,282 - INFO - === SCRAPING COMPLETED ===
+2025-11-21 21:39:02,283 - INFO - URLs discovered: 20
+2025-11-21 21:39:02,283 - INFO - Successfully scraped: 16
+2025-11-21 21:39:02,283 - INFO - Failed: 0
+2025-11-21 21:39:02,283 - INFO - Skipped (already scraped): 4
+2025-11-21 21:39:02,283 - INFO - Total URLs in database: 76
